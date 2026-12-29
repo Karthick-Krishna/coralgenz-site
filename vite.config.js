@@ -2,16 +2,6 @@ import { resolve } from 'path';
 import fs from 'fs';
 import { defineConfig } from 'vite';
 
-const blogInputs = {};
-if (fs.existsSync(resolve('blog'))) {
-  fs.readdirSync(resolve('blog')).forEach(file => {
-    if (file.endsWith('.html')) {
-      const key = 'blog_' + file.replace('.html', '').replace(/[^a-zA-Z0-9]/g, '_');
-      blogInputs[key] = resolve('blog', file);
-    }
-  });
-}
-
 export default defineConfig({
   plugins: [
     {
@@ -22,14 +12,6 @@ export default defineConfig({
           const [pathname, search] = req.url.split('?');
           if (pathname === '/about' || pathname === '/about-us') {
             req.url = '/about-us.html' + (search ? '?' + search : '');
-            return next();
-          }
-          if (pathname === '/blog' || pathname === '/blog/') {
-            req.url = '/blog.html' + (search ? '?' + search : '');
-            return next();
-          }
-          if (pathname === '/rate' || pathname === '/rate/' || pathname.startsWith('/rate/review/') || pathname.startsWith('/rate-us/review/') || pathname.startsWith('/review/')) {
-            req.url = '/rate/index.html' + (search ? '?' + search : '');
             return next();
           }
           if (pathname && !pathname.includes('.') && pathname !== '/') {
@@ -47,11 +29,12 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve('index.html'),
-        blog: resolve('blog.html'),
         team: resolve('team.html'),
         karthickKrishna: resolve('karthick-krishna.html'),
-        thanvanthH: resolve('thanvanth-h.html'),
-        sharveshwaranR: resolve('sharveshwaran-r.html'),
+        enterpriseSolutions: resolve('enterprise-solutions.html'),
+        securityAndTrust: resolve('security-and-trust.html'),
+        caseStudies: resolve('case-studies.html'),
+        careers: resolve('careers.html'),
         aboutUs: resolve('about-us.html'),
         knowMore: resolve('know-more.html'),
         collaboratedProducts: resolve('collaborated-products.html'),
@@ -67,24 +50,22 @@ export default defineConfig({
         mvpDevelopment: resolve('our-services/mvp-development.html'),
         pwaDevelopment: resolve('our-services/pwa-development.html'),
         salesforce: resolve('salesforce.html'),
-        qr: resolve('coralgenz-qr.html'),
-        vault: resolve('coralgenz-vault.html'),
-        compiler: resolve('coralgenz-compiler.html'),
+        qr: resolve('heliozeal-qr.html'),
+        vault: resolve('heliozeal-vault.html'),
+        compiler: resolve('heliozeal-compiler.html'),
         ourServices: resolve('our-services.html'),
         ourProducts: resolve('our-products.html'),
         contact: resolve('contact.html'),
         ourHighlights: resolve('our-highlights.html'),
         highlightSecureFormat: resolve('our-highlights/worlds-first-secure-format.html'),
-        highlightVault: resolve('our-highlights/coralgenz-vault-security.html'),
-        highlightQr: resolve('our-highlights/coralgenz-qr-telemetry.html'),
-        highlightCompiler: resolve('our-highlights/coralgenz-compiler-engine.html'),
+        highlightVault: resolve('our-highlights/heliozeal-vault-security.html'),
+        highlightQr: resolve('our-highlights/heliozeal-qr-telemetry.html'),
+        highlightCompiler: resolve('our-highlights/heliozeal-compiler-engine.html'),
         highlightCleanArch: resolve('our-highlights/clean-architecture-standards.html'),
         highlightPartner: resolve('our-highlights/microsoft-salesforce-partner.html'),
         partneredStartups: resolve('partnered-startups.html'),
         becomePartner: resolve('become-a-partner.html'),
-        privacyPolicy: resolve('privacy-policy.html'),
-        rateUs: resolve('rate-us.html'),
-        ...blogInputs
+        privacyPolicy: resolve('privacy-policy.html')
       }
     }
   }

@@ -1,5 +1,5 @@
 /**
- * Coralgenz Global - Frontend Interactions & Dynamic Engine
+ * Heliozeal Corporations - Frontend Interactions & Dynamic Engine
  * Pure Vanilla JavaScript - High Performance & Ultra-Smooth 60-120fps
  */
 
@@ -326,8 +326,24 @@ function toggleMobileHighlightsMenu(e) {
   }
 }
 
-/* Active Highlight for 3-Line Menu when on/clicking an item inside it */
+/* Active Highlight for Navigation Links & 3-Line Menu */
+function syncNavActiveStates() {
+  const path = (window.location.pathname.replace(/\/$/, '') || '/').toLowerCase().replace(/\.html$/, '') || '/';
+  document.querySelectorAll('.site-header .nav-links a[href], .mobile-menu a[href]').forEach((link) => {
+    const rawHref = (link.getAttribute('href') || '').split('#')[0].replace(/\/$/, '') || '/';
+    const isMatch = rawHref === path || (rawHref !== '/' && path.startsWith(rawHref + '/'));
+    if (isMatch) {
+      link.classList.add('active');
+      link.setAttribute('aria-current', 'page');
+    } else {
+      link.classList.remove('active');
+      link.removeAttribute('aria-current');
+    }
+  });
+}
+
 function updateThreeDotsActiveState() {
+  syncNavActiveStates();
   const threeDotsBtn = document.querySelector('.three-dots-btn');
   const mobileToggle = document.querySelector('.mobile-toggle');
   const path = (window.location.pathname.replace(/\/$/, '') || '/').toLowerCase();
@@ -335,13 +351,14 @@ function updateThreeDotsActiveState() {
   const href = window.location.href.toLowerCase();
 
   const isInsideThreeDotsPage = 
-    path === '/blog' || href.includes('/blog') ||
     path === '/rate-us' || href.includes('/rate-us') ||
     path === '/team' || href.includes('/team') ||
     path === '/collaborated-products' || href.includes('/collaborated-products') ||
     path === '/karthick-krishna' || href.includes('/karthick-krishna') ||
-    path === '/thanvanth-h' || href.includes('/thanvanth-h') ||
-    path === '/sharveshwaran-r' || href.includes('/sharveshwaran-r') ||
+    path === '/enterprise-solutions' || href.includes('/enterprise-solutions') ||
+    path === '/security-and-trust' || href.includes('/security-and-trust') ||
+    path === '/case-studies' || href.includes('/case-studies') ||
+    path === '/careers' || href.includes('/careers') ||
     path === '/privacy-policy' || href.includes('/privacy-policy') ||
     hash === '#certifications';
 

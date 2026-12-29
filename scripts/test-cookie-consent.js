@@ -1,5 +1,5 @@
 /**
- * Automated Test Suite for Coralgenz Cookie Consent Management System
+ * Automated Test Suite for Heliozeal Cookie Consent Management System
  */
 
 // Minimal DOM mock for Node.js environment
@@ -85,7 +85,7 @@ global.document = {
 };
 
 global.window = {
-  location: { protocol: 'https:', hostname: 'coralgenz.net' },
+  location: { protocol: 'https:', hostname: 'heliozeal.net' },
   addEventListener: (evt, fn) => {
     if (!global.window._listeners[evt]) global.window._listeners[evt] = [];
     global.window._listeners[evt].push(fn);
@@ -192,7 +192,7 @@ async function runTests() {
     consentTimestamp: oldDate,
     consentVersion: '1.0'
   };
-  global.localStorage.setItem('coralgenz_consent_v1', JSON.stringify(expiredPayload));
+  global.localStorage.setItem('heliozeal_consent_v1', JSON.stringify(expiredPayload));
   const expiredCheck = getCookieConsent();
   console.assert(expiredCheck === null, 'Expired consent must evaluate to null');
   console.log('✓ Expired consent (>180 days) correctly invalidates and prompts for renewal');
@@ -208,7 +208,7 @@ async function runTests() {
     consentTimestamp: new Date().toISOString(),
     consentVersion: '0.9'
   };
-  global.localStorage.setItem('coralgenz_consent_v1', JSON.stringify(oldVersionPayload));
+  global.localStorage.setItem('heliozeal_consent_v1', JSON.stringify(oldVersionPayload));
   const versionCheck = getCookieConsent();
   console.assert(versionCheck === null, 'Outdated policy version must evaluate to null');
   console.log('✓ Outdated consent version correctly prompts for renewal');
@@ -227,7 +227,7 @@ async function runTests() {
   console.assert(getCookieConsent() !== null, 'Should have active consent before reset');
   resetCookieConsent();
   console.assert(getCookieConsent() === null, 'Consent should evaluate to null after reset');
-  console.assert(global.localStorage.getItem('coralgenz_consent_v1') === null, 'localStorage item should be purged');
+  console.assert(global.localStorage.getItem('heliozeal_consent_v1') === null, 'localStorage item should be purged');
   console.log('✓ resetCookieConsent successfully purges stored consent and resets data');
 
   console.log('\n===========================================');

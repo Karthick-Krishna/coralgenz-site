@@ -1,5 +1,5 @@
 # ==============================================================================
-# CORALGENZ GLOBAL - SEARCH ENGINE & IMAGE CRAWLER DIRECTIVES
+# HELIOZEAL CORPORATIONS - SEARCH ENGINE & IMAGE CRAWLER DIRECTIVES
 # Full Crawlability & Immediate Image Indexing for Google, Bing & Social Crawlers
 # ==============================================================================
 
@@ -191,11 +191,7 @@ Allow: /llms.txt
 Allow: /llms-full.txt
 
 # XML Sitemaps
-Sitemap: https://coralgenz.net/sitemap.xml
-Sitemap: https://coralgenz.net/image-sitemap.xml
-Sitemap: https://coralgenz.net/rate/sitemap.xml
-Sitemap: https://coralgenz.net/rate/sitemap-main.xml
-Sitemap: https://coralgenz.net/rate/sitemap-reviews-1.xml
-Sitemap: https://coralgenz.net/rate/sitemap-reviews-2.xml
+Sitemap: https://heliozeal.net/sitemap.xml
+Sitemap: https://heliozeal.net/image-sitemap.xml
 
 

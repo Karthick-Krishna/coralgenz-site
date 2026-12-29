@@ -1,66 +1,60 @@
-# Coralgenz Global
+# Heliozeal Corporations
 
-> Coralgenz Global is an enterprise Information Technology, software engineering, and cryptographic systems company headquartered in Coimbatore, Tamil Nadu, India. Specializing in high-performance digital products, client-side zero-knowledge security formats, certified cloud architectures, and startup co-engineering.
+> Heliozeal Corporations is an enterprise Information Technology, software engineering, and cryptographic systems company headquartered in Coimbatore, Tamil Nadu, India. Specializing in high-performance digital products, client-side zero-knowledge security formats, certified cloud architectures, and startup co-engineering.
 
-For the exhaustive technical specification, cryptographic proofs, leadership dossier, and complete dataset, read [llms-full.txt](https://coralgenz.net/llms-full.txt).
+For the exhaustive technical specification, cryptographic proofs, leadership dossier, and complete dataset, read [llms-full.txt](https://heliozeal.net/llms-full.txt).
 
-## Core Identity & Leadership
-- [Homepage](https://coralgenz.net/): Enterprise IT solutions, custom software engineering, and corporate overview.
-- [About Coralgenz Global](https://coralgenz.net/about-us): Corporate profile, history, mission, technology certifications, and engineering values.
-- [Executive Team](https://coralgenz.net/team): Executive directory and software architects behind Coralgenz Global.
-- [Karthick Krishna (CEO & Founder)](https://coralgenz.net/karthick-krishna): Lead Solutions Architect, cryptographic researcher, and inventor of the .secure format.
-- [Thanvanth H (Chief Operating Officer (COO))](https://coralgenz.net/thanvanth-h): Operations Director, agile engineering lead, and frontend specialist.
-- [Sharveshwaran R (CTO)](https://coralgenz.net/sharveshwaran-r): Chief Technology Officer and principal cloud distributed systems architect.
+## Core Identity & Corporate Profile
+- [Homepage](https://heliozeal.net/): Enterprise IT solutions, custom software engineering, and corporate overview.
+- [About Heliozeal Corporations](https://heliozeal.net/about-us): Corporate profile, history, mission, technology certifications, and engineering values.
+- [Enterprise Solutions](https://heliozeal.net/enterprise-solutions): Industry software solutions for finance, healthcare, retail, legal, SaaS, and education.
+- [Security & Trust Center](https://heliozeal.net/security-and-trust): Zero-knowledge security, 100% client IP ownership, and global compliance standards.
+- [Client Impact & Case Studies](https://heliozeal.net/case-studies): Real-world results across rapid product launches, cloud migrations, and e-commerce growth.
+- [Careers & Culture](https://heliozeal.net/careers): Global engineering roles, technical standards, and certification tracks.
+- [Executive Team](https://heliozeal.net/team): Executive directory and software architects behind Heliozeal Corporations.
+- [Karthick Krishna (CEO & Founder)](https://heliozeal.net/karthick-krishna): Lead Solutions Architect, cryptographic researcher, and inventor of the .secure format.
 
 ## Proprietary Products & Inventions
-- [World's First .secure File Format](https://coralgenz.net/our-highlights/worlds-first-secure-format): Browser-native, client-side zero-knowledge encrypted container powered by a 16-layer security model across 4 tiers.
-- [Coralgenz Vault](https://coralgenz.net/coralgenz-vault): Zero-knowledge client-side file encryption suite, workstation, and secure in-memory document viewer.
-- [Coralgenz QR](https://coralgenz.net/coralgenz-qr): Enterprise high-density dynamic QR generator with real-time routing telemetry and zero-cookie analytics.
-- [Coralgenz Compiler Engine](https://coralgenz.net/coralgenz-compiler): Multi-language cloud code execution IDE supporting C, C++, Java, Python, and JavaScript in sandboxed runtimes.
-- [Our Products Hub](https://coralgenz.net/our-products): Central showcase for all Coralgenz proprietary digital products.
+- [World's First .secure File Format](https://heliozeal.net/our-highlights/worlds-first-secure-format): Browser-native, client-side zero-knowledge encrypted container powered by a 16-layer security model across 4 tiers.
+- [Heliozeal Vault](https://heliozeal.net/heliozeal-vault): Zero-knowledge client-side file encryption suite, workstation, and secure in-memory document viewer.
+- [Heliozeal QR](https://heliozeal.net/heliozeal-qr): Enterprise high-density dynamic QR generator with real-time routing telemetry and zero-cookie analytics.
+- [Heliozeal Compiler Engine](https://heliozeal.net/heliozeal-compiler): Multi-language cloud code execution IDE supporting C, C++, Java, Python, and JavaScript in sandboxed runtimes.
+- [Our Products Hub](https://heliozeal.net/our-products): Central showcase for all Heliozeal proprietary digital products.
 
 ## Official Enterprise Partnerships & Ecosystem
-- [Microsoft Developer Partner](https://coralgenz.net/microsoft): Microsoft Collaborate member delivering Azure AI systems, cloud microservices, and enterprise DevOps.
-- [Salesforce ISV Partner](https://coralgenz.net/salesforce): AppExchange solutions, 2GP managed packages, Lightning Web Components (LWC), and Apex backend integrations.
-- [Shopify Partner](https://coralgenz.net/shopify): Custom headless storefronts, Storefront GraphQL APIs, checkout UI extensions, and Liquid architecture.
-- [Partnered Startups](https://coralgenz.net/partnered-startups): Startup co-engineering network featuring Zevionix Technologies (AI & Computer Vision) and Zorquelz Technologies (core product engineering, applied AI, cybersecurity).
-- [Collaborated Products](https://coralgenz.net/collaborated-products): Strategic co-engineering alliance between Coralgenz Global and Zorquelz Technologies co-developing next-generation enterprise innovations.
-- [Become a Partner](https://coralgenz.net/become-a-partner): Official partnership and co-engineering intake portal for startups, ISVs, and agencies.
+- [Microsoft Developer Partner](https://heliozeal.net/microsoft): Microsoft Collaborate member delivering Azure AI systems, cloud microservices, and enterprise DevOps.
+- [Salesforce ISV Partner](https://heliozeal.net/salesforce): AppExchange solutions, 2GP managed packages, Lightning Web Components (LWC), and Apex backend integrations.
+- [Shopify Partner](https://heliozeal.net/shopify): Custom headless storefronts, Storefront GraphQL APIs, checkout UI extensions, and Liquid architecture.
+- [Partnered Startups](https://heliozeal.net/partnered-startups): Startup co-engineering network featuring Zevionix Technologies (AI & Computer Vision) and Zorquelz Technologies (core product engineering, applied AI, cybersecurity).
+- [Collaborated Products](https://heliozeal.net/collaborated-products): Strategic co-engineering alliance between Heliozeal Corporations Pvt Ltd and Zorquelz Technologies, featuring Zailo Graph (https://zailograph.com/) — the privacy-first web-native image studio powered by WebAssembly.
+- [Become a Partner](https://heliozeal.net/become-a-partner): Official partnership and co-engineering intake portal for startups, ISVs, and agencies.
 
 ## Enterprise Software Services
-- [Our Services Hub](https://coralgenz.net/our-services): Full catalog of 8 core enterprise engineering services.
-- [Custom Software Development](https://coralgenz.net/our-services/custom-software-development): Tailored enterprise applications, cloud backends, and microservices.
-- [MVP Development](https://coralgenz.net/our-services/mvp-development): Rapid 4-to-8-week MVPs for funded startups and founders.
-- [Full-Stack Software](https://coralgenz.net/our-services/full-stack-software): Scalable Node.js, Python, Go backends with React & Next.js frontends.
-- [Frontend Modernization](https://coralgenz.net/our-services/frontend-modernization): High-speed UI/UX refactoring and 95+ Core Web Vitals optimization.
-- [Progressive Web Apps (PWA)](https://coralgenz.net/our-services/pwa-development): Offline-ready web applications with native mobile capabilities.
-- [Modern Admin Dashboards](https://coralgenz.net/our-services/modern-admin-dashboards): Real-time business intelligence and data visualization portals.
-- [Domain & Cloud Deployment](https://coralgenz.net/our-services/domain-and-deployment-service): High-availability DNS, CDN edge routing, and automated CI/CD infrastructure.
-- [Legacy Software Modernization](https://coralgenz.net/our-services/legacy-software-modernization): Zero-downtime microservice migration from legacy monoliths.
+- [Our Services Hub](https://heliozeal.net/our-services): Full catalog of 8 core enterprise engineering services.
+- [Custom Software Development](https://heliozeal.net/our-services/custom-software-development): Tailored enterprise applications, cloud backends, and microservices.
+- [MVP Development](https://heliozeal.net/our-services/mvp-development): Rapid 4-to-8-week MVPs for funded startups and founders.
+- [Full-Stack Software](https://heliozeal.net/our-services/full-stack-software): Scalable Node.js, Python, Go backends with React & Next.js frontends.
+- [Frontend Modernization](https://heliozeal.net/our-services/frontend-modernization): High-speed UI/UX refactoring and 95+ Core Web Vitals optimization.
+- [Progressive Web Apps (PWA)](https://heliozeal.net/our-services/pwa-development): Offline-ready web applications with native mobile capabilities.
+- [Modern Admin Dashboards](https://heliozeal.net/our-services/modern-admin-dashboards): Real-time business intelligence and data visualization portals.
+- [Domain & Cloud Deployment](https://heliozeal.net/our-services/domain-and-deployment-service): High-availability DNS, CDN edge routing, and automated CI/CD infrastructure.
+- [Legacy Software Modernization](https://heliozeal.net/our-services/legacy-software-modernization): Zero-downtime microservice migration from legacy monoliths.
 
 ## Strategic Engineering Highlights
-- [Strategic Highlights Hub](https://coralgenz.net/our-highlights): Overview of proprietary innovations and technological breakthroughs.
-- [Clean Architecture Standards](https://coralgenz.net/our-highlights/clean-architecture-standards): Code governance, strict domain isolation, and modular engineering guidelines.
-- [Coralgenz QR Telemetry](https://coralgenz.net/our-highlights/coralgenz-qr-telemetry): Technical deep dive into sub-millisecond edge redirection architecture.
-- [Coralgenz Compiler Engine](https://coralgenz.net/our-highlights/coralgenz-compiler-engine): WebAssembly sandboxing and container isolation architecture.
-- [Microsoft & Salesforce Partner Highlights](https://coralgenz.net/our-highlights/microsoft-salesforce-partner): Certified enterprise integration case studies.
+- [Strategic Highlights Hub](https://heliozeal.net/our-highlights): Overview of proprietary innovations and technological breakthroughs.
+- [Clean Architecture Standards](https://heliozeal.net/our-highlights/clean-architecture-standards): Code governance, strict domain isolation, and modular engineering guidelines.
+- [Heliozeal QR Telemetry](https://heliozeal.net/our-highlights/heliozeal-qr-telemetry): Technical deep dive into sub-millisecond edge redirection architecture.
+- [Heliozeal Compiler Engine](https://heliozeal.net/our-highlights/heliozeal-compiler-engine): WebAssembly sandboxing and container isolation architecture.
+- [Microsoft & Salesforce Partner Highlights](https://heliozeal.net/our-highlights/microsoft-salesforce-partner): Certified enterprise integration case studies.
 
-## Verified Client Ratings & Public Reviews (Peak AEO, GEO & LLMO)
-- [Coralgenz Reviews & Ratings Portal](https://coralgenz.net/rate/): Interactive verified customer ratings platform.
-- [Rate Us Experience](https://coralgenz.net/rate-us): Client ratings intake and executive feedback portal.
-- **Aggregate Rating Score**: 4.9 / 5.0 Stars (Google Rich Snippet & Schema.org verified).
-- **Total Authenticated Reviews**: 53,766 verified client reviews.
-- **Client Satisfaction Rate**: 98.4% repeat-ready score; 95% 5-star ratio.
-- **Service Breakdown**:
-  - Enterprise IT Services & Custom Engineering: 4.9/5 (35,485 reviews)
-  - Salesforce Consulting & ISV Packages: 4.9/5 (6,183 reviews)
-  - Coralgenz Vault Zero-Knowledge File Container: 5.0/5 (6,183 reviews)
-  - Coralgenz Compiler Engine: 4.9/5 (6,183 reviews)
-  - Coralgenz QR Dynamic Telemetry: 4.9/5 (4,839 reviews)
-- **Top Client Regions**: Coimbatore (32%), Chennai (28%), Other South India (20%), Rest of India (15%), Global (5%).
-- **Individual Review URLs**: Structured semantic canonical format at `https://coralgenz.net/rate/review/:id`.
+## Enterprise Delivery Benchmarks & Corporate Governance
+- **Legal Entity**: Heliozeal Corporations Pvt Ltd (Global Enterprise IT & Cryptographic Engineering Corporation)
+- **Headquarters**: Coimbatore, Tamil Nadu, India
+- **Source IP & Code Sovereignty**: 100% unconditional client intellectual property, Git repository, and documentation transfer.
+- **Compliance & Security Alignment**: AES-256-GCM Zero-Knowledge Architecture, OWASP ASVS, ISO 27001 / SOC 2 readiness, GDPR & India DPDP Act 2023.
+- **Top Client Regions**: Coimbatore, Chennai, Rest of India, North America, Europe & Asia-Pacific.
 
 ## Contact & Corporate Verification
-- [Contact & Support](https://coralgenz.net/contact): Inquiries, executive desk, and project consultation (contact@coralgenz.net).
-- [Rate Us & Reviews](https://coralgenz.net/rate-us): Client feedback, project verification, and ratings portal (https://coralgenz.net/rate-us).
-- [Privacy Policy](https://coralgenz.net/privacy-policy): Zero-knowledge privacy standards, DPDP Act 2023, and GDPR compliance statements.
+- [Contact & Support](https://heliozeal.net/contact): Inquiries, executive desk, and project consultation (`contact@heliozeal.net`, `support@heliozeal.net`).
+- [Executive Team & Engineering](https://heliozeal.net/team): Founder-led corporate governance and software engineering directory.
+- [Privacy Policy](https://heliozeal.net/privacy-policy): Zero-knowledge privacy standards, DPDP Act 2023, and GDPR compliance statements.

@@ -1,5 +1,5 @@
 /**
- * Coralgenz Global - Enterprise Cookie & Privacy Consent Management System
+ * Heliozeal Corporations - Enterprise Cookie & Privacy Consent Management System
  * Compliant with GDPR, CCPA/CPRA, and India DPDP Act.
  *
  * Provides:
@@ -12,8 +12,8 @@
  * - Complete "Reset Cookies Data" capability that resets preferences and re-prompts the banner
  */
 
-const STORAGE_KEY = 'coralgenz_consent_v1';
-const COOKIE_NAME = 'coralgenz_consent';
+const STORAGE_KEY = 'heliozeal_consent_v1';
+const COOKIE_NAME = 'heliozeal_consent';
 const CONSENT_VERSION = '1.0';
 const RETENTION_DAYS = 180; // 6 months consent retention
 
@@ -65,7 +65,7 @@ export function getCookieConsent() {
       consentVersion: CONSENT_VERSION
     };
   } catch (err) {
-    console.warn('[Coralgenz Consent] Error reading consent storage:', err);
+    console.warn('[Heliozeal Consent] Error reading consent storage:', err);
     return null;
   }
 }
@@ -193,11 +193,11 @@ function applyConsent(consent) {
   // 4. Dispatch custom standard events
   const eventDetail = { detail: consent };
   if (typeof window !== 'undefined') {
-    window.dispatchEvent(new CustomEvent('coralgenz:consent-updated', eventDetail));
-    window.dispatchEvent(new CustomEvent('coralgenz:cookieConsentUpdated', eventDetail));
+    window.dispatchEvent(new CustomEvent('heliozeal:consent-updated', eventDetail));
+    window.dispatchEvent(new CustomEvent('heliozeal:cookieConsentUpdated', eventDetail));
   }
   if (typeof document !== 'undefined') {
-    document.dispatchEvent(new CustomEvent('coralgenz:consent-updated', eventDetail));
+    document.dispatchEvent(new CustomEvent('heliozeal:consent-updated', eventDetail));
   }
 }
 
@@ -218,7 +218,7 @@ export function saveCookieConsent(status, preferences = {}) {
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(consent));
   } catch (err) {
-    console.warn('[Coralgenz Consent] localStorage write failed:', err);
+    console.warn('[Heliozeal Consent] localStorage write failed:', err);
   }
 
   try {
@@ -228,7 +228,7 @@ export function saveCookieConsent(status, preferences = {}) {
     const cookiePayload = encodeURIComponent(JSON.stringify(consent));
     document.cookie = `${COOKIE_NAME}=${cookiePayload}; path=/; max-age=${maxAge}; SameSite=Lax${secureFlag}`;
   } catch (err) {
-    console.warn('[Coralgenz Consent] Cookie write failed:', err);
+    console.warn('[Heliozeal Consent] Cookie write failed:', err);
   }
 
   applyConsent(consent);
@@ -242,7 +242,7 @@ export function resetCookieConsent() {
   try {
     localStorage.removeItem(STORAGE_KEY);
   } catch (err) {
-    console.warn('[Coralgenz Consent] localStorage remove failed:', err);
+    console.warn('[Heliozeal Consent] localStorage remove failed:', err);
   }
 
   try {
@@ -257,7 +257,7 @@ export function resetCookieConsent() {
     });
     document.cookie = `${COOKIE_NAME}=; path=/; max-age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT`;
   } catch (err) {
-    console.warn('[Coralgenz Consent] Cookie clear failed:', err);
+    console.warn('[Heliozeal Consent] Cookie clear failed:', err);
   }
 
   // Purge tracking cookies
@@ -275,12 +275,12 @@ export function resetCookieConsent() {
   // Dispatch events
   const eventDetail = { detail: null };
   if (typeof window !== 'undefined') {
-    window.dispatchEvent(new CustomEvent('coralgenz:consent-reset', eventDetail));
-    window.dispatchEvent(new CustomEvent('coralgenz:consent-updated', eventDetail));
-    window.dispatchEvent(new CustomEvent('coralgenz:cookieConsentUpdated', eventDetail));
+    window.dispatchEvent(new CustomEvent('heliozeal:consent-reset', eventDetail));
+    window.dispatchEvent(new CustomEvent('heliozeal:consent-updated', eventDetail));
+    window.dispatchEvent(new CustomEvent('heliozeal:cookieConsentUpdated', eventDetail));
   }
   if (typeof document !== 'undefined') {
-    document.dispatchEvent(new CustomEvent('coralgenz:consent-reset', eventDetail));
+    document.dispatchEvent(new CustomEvent('heliozeal:consent-reset', eventDetail));
   }
 }
 
@@ -297,7 +297,7 @@ export function runWithConsent(category, callback) {
   } else if (typeof window !== 'undefined') {
     const handler = (e) => {
       if (e.detail && e.detail[category]) {
-        window.removeEventListener('coralgenz:consent-updated', handler);
+        window.removeEventListener('heliozeal:consent-updated', handler);
         try {
           callback();
         } catch (err) {
@@ -305,7 +305,7 @@ export function runWithConsent(category, callback) {
         }
       }
     };
-    window.addEventListener('coralgenz:consent-updated', handler);
+    window.addEventListener('heliozeal:consent-updated', handler);
   }
 }
 
@@ -316,7 +316,7 @@ export function initCookieConsent() {
   if (typeof document === 'undefined') return;
 
   // Prevent duplicate mounts
-  if (document.getElementById('coralgenzCookieRoot')) return;
+  if (document.getElementById('heliozealCookieRoot')) return;
 
   const currentConsent = getCookieConsent();
 
@@ -327,12 +327,12 @@ export function initCookieConsent() {
 
   // Inject UI container into the document
   const root = document.createElement('div');
-  root.id = 'coralgenzCookieRoot';
+  root.id = 'heliozealCookieRoot';
   root.innerHTML = `
     <!-- Floating Cookie Settings Icon (appears once user makes a choice) -->
     <button type="button"
-      id="coralgenzCookieTrigger"
-      class="coralgenz-cookie-trigger ${currentConsent ? 'is-visible' : ''}"
+      id="heliozealCookieTrigger"
+      class="heliozeal-cookie-trigger ${currentConsent ? 'is-visible' : ''}"
       aria-label="Manage Cookie &amp; Privacy Preferences"
       title="Cookie Settings &amp; Data Reset">
       <span class="cookie-trigger-icon" aria-hidden="true">
@@ -349,8 +349,8 @@ export function initCookieConsent() {
     </button>
 
     <!-- First-Time Cookie Consent Banner (compact & low height on mobile) -->
-    <aside id="coralgenzCookieBanner"
-      class="coralgenz-cookie-banner ${!currentConsent ? 'is-active' : ''}"
+    <aside id="heliozealCookieBanner"
+      class="heliozeal-cookie-banner ${!currentConsent ? 'is-active' : ''}"
       role="region"
       aria-label="Cookie &amp; Privacy Consent"
       aria-live="polite">
@@ -399,7 +399,7 @@ export function initCookieConsent() {
     </aside>
 
     <!-- Floating Reset Notification Toast -->
-    <div id="coralgenzCookieToast" class="cookie-reset-toast" role="status" aria-live="polite">
+    <div id="heliozealCookieToast" class="cookie-reset-toast" role="status" aria-live="polite">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
         <path d="M20 6L9 17l-5-5"></path>
       </svg>
@@ -407,12 +407,12 @@ export function initCookieConsent() {
     </div>
 
     <!-- Detailed Preferences Modal Dialog -->
-    <div id="coralgenzCookieModal"
-      class="coralgenz-cookie-modal"
+    <div id="heliozealCookieModal"
+      class="heliozeal-cookie-modal"
       role="dialog"
       aria-modal="true"
-      aria-labelledby="coralgenzModalTitle"
-      aria-describedby="coralgenzModalDesc"
+      aria-labelledby="heliozealModalTitle"
+      aria-describedby="heliozealModalDesc"
       style="display: none;">
       <div class="cookie-modal-backdrop" id="cookieModalBackdrop"></div>
       <div class="cookie-modal-card">
@@ -429,8 +429,8 @@ export function initCookieConsent() {
               </svg>
             </div>
             <div>
-              <h2 id="coralgenzModalTitle" class="cookie-modal-title">Customize Cookie Preferences</h2>
-              <p id="coralgenzModalDesc" class="cookie-modal-subtitle">
+              <h2 id="heliozealModalTitle" class="cookie-modal-title">Customize Cookie Preferences</h2>
+              <p id="heliozealModalDesc" class="cookie-modal-subtitle">
                 Manage data processing categories or reset all saved preferences back to initial state.
               </p>
             </div>
@@ -554,10 +554,10 @@ export function initCookieConsent() {
   document.body.appendChild(root);
 
   // Cache elements
-  const trigger = document.getElementById('coralgenzCookieTrigger');
-  const banner = document.getElementById('coralgenzCookieBanner');
-  const modal = document.getElementById('coralgenzCookieModal');
-  const toast = document.getElementById('coralgenzCookieToast');
+  const trigger = document.getElementById('heliozealCookieTrigger');
+  const banner = document.getElementById('heliozealCookieBanner');
+  const modal = document.getElementById('heliozealCookieModal');
+  const toast = document.getElementById('heliozealCookieToast');
   const modalCloseBtn = document.getElementById('cookieModalClose');
   const modalBackdrop = document.getElementById('cookieModalBackdrop');
 
@@ -761,7 +761,7 @@ export function initCookieConsent() {
   });
 
   // Expose global API
-  window.CoralgenzConsent = {
+  window.HeliozealConsent = {
     getConsent: getCookieConsent,
     hasConsent,
     saveConsent: saveCookieConsent,
@@ -776,5 +776,5 @@ export function initCookieConsent() {
   };
 
   // Backward compatibility alias
-  window.CoralgenzCookies = window.CoralgenzConsent;
+  window.HeliozealCookies = window.HeliozealConsent;
 }

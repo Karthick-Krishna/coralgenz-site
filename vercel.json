@@ -24,17 +24,17 @@
     },
     {
       "source": "/vault",
-      "destination": "/coralgenz-vault",
+      "destination": "/heliozeal-vault",
       "permanent": true
     },
     {
       "source": "/compiler",
-      "destination": "/coralgenz-compiler",
+      "destination": "/heliozeal-compiler",
       "permanent": true
     },
     {
       "source": "/qr",
-      "destination": "/coralgenz-qr",
+      "destination": "/heliozeal-qr",
       "permanent": true
     },
     {
@@ -58,33 +58,33 @@
       "permanent": true
     },
     {
-      "source": "/coo",
-      "destination": "/thanvanth-h",
-      "permanent": true
-    },
-    {
-      "source": "/cto",
-      "destination": "/sharveshwaran-r",
-      "permanent": true
-    },
-    {
       "source": "/internship",
-      "destination": "/contact",
+      "destination": "/careers",
       "permanent": true
     },
     {
       "source": "/internships",
-      "destination": "/contact",
-      "permanent": true
-    },
-    {
-      "source": "/careers",
-      "destination": "/contact",
+      "destination": "/careers",
       "permanent": true
     },
     {
       "source": "/jobs",
-      "destination": "/contact",
+      "destination": "/careers",
+      "permanent": true
+    },
+    {
+      "source": "/solutions",
+      "destination": "/enterprise-solutions",
+      "permanent": true
+    },
+    {
+      "source": "/security",
+      "destination": "/security-and-trust",
+      "permanent": true
+    },
+    {
+      "source": "/trust",
+      "destination": "/security-and-trust",
       "permanent": true
     },
     {
@@ -133,70 +133,102 @@
       "permanent": true
     },
     {
-      "source": "/ratings",
-      "destination": "/rate-us",
+      "source": "/coralgenz-vault",
+      "destination": "/heliozeal-vault",
       "permanent": true
     },
     {
-      "source": "/blogs",
-      "destination": "/blog",
+      "source": "/coralgenz-vault.html",
+      "destination": "/heliozeal-vault",
       "permanent": true
     },
     {
-      "source": "/articles",
-      "destination": "/blog",
+      "source": "/coralgenz-compiler",
+      "destination": "/heliozeal-compiler",
       "permanent": true
     },
     {
-      "source": "/posts",
-      "destination": "/blog",
+      "source": "/coralgenz-compiler.html",
+      "destination": "/heliozeal-compiler",
       "permanent": true
     },
     {
-      "source": "/blog/meet-the-founders-how-karthick-krishna-m-s-and",
-      "destination": "/blog/meet-the-leadership-how-founder-karthick-krishna-m-s",
+      "source": "/coralgenz-qr",
+      "destination": "/heliozeal-qr",
       "permanent": true
     },
     {
-      "source": "/blog/meet-the-founders-how-karthick-krishna-m-s-and.html",
-      "destination": "/blog/meet-the-leadership-how-founder-karthick-krishna-m-s",
+      "source": "/coralgenz-qr.html",
+      "destination": "/heliozeal-qr",
       "permanent": true
-    }
-  ],
-  "rewrites": [
+    },
+    {
+      "source": "/our-highlights/coralgenz-vault-security",
+      "destination": "/our-highlights/heliozeal-vault-security",
+      "permanent": true
+    },
+    {
+      "source": "/our-highlights/coralgenz-vault-security.html",
+      "destination": "/our-highlights/heliozeal-vault-security",
+      "permanent": true
+    },
+    {
+      "source": "/our-highlights/coralgenz-qr-telemetry",
+      "destination": "/our-highlights/heliozeal-qr-telemetry",
+      "permanent": true
+    },
+    {
+      "source": "/our-highlights/coralgenz-qr-telemetry.html",
+      "destination": "/our-highlights/heliozeal-qr-telemetry",
+      "permanent": true
+    },
+    {
+      "source": "/our-highlights/coralgenz-compiler-engine",
+      "destination": "/our-highlights/heliozeal-compiler-engine",
+      "permanent": true
+    },
+    {
+      "source": "/our-highlights/coralgenz-compiler-engine.html",
+      "destination": "/our-highlights/heliozeal-compiler-engine",
+      "permanent": true
+    },
+    {
+      "source": "/rate-us",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/rate-us.html",
+      "destination": "/",
+      "permanent": true
+    },
     {
       "source": "/rate",
-      "destination": "/rate/index.html"
+      "destination": "/",
+      "permanent": true
     },
     {
       "source": "/rate/",
-      "destination": "/rate/index.html"
+      "destination": "/",
+      "permanent": true
     },
     {
-      "source": "/rate/review/:id",
-      "destination": "/rate/index.html"
+      "source": "/rate/:match*",
+      "destination": "/",
+      "permanent": true
     },
     {
-      "source": "/rate-us/review/:id",
-      "destination": "/rate/index.html"
+      "source": "/ratings",
+      "destination": "/",
+      "permanent": true
     },
     {
       "source": "/review/:id",
-      "destination": "/rate/index.html"
-    },
-    {
-      "source": "/rate/category/:category",
-      "destination": "/rate/index.html"
-    },
-    {
-      "source": "/rate/sitemap(.*)\\.xml",
-      "destination": "/rate/sitemap$1.xml"
-    },
-    {
-      "source": "/rate/robots.txt",
-      "destination": "/rate/robots.txt"
+      "destination": "/",
+      "permanent": true
     }
   ],
+  "rewrites": [],
   "headers": [
     {
       "source": "/(.*)",
