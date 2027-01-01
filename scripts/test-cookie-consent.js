@@ -85,7 +85,7 @@ global.document = {
 };
 
 global.window = {
-  location: { protocol: 'https:', hostname: 'heliozeal.net' },
+  location: { protocol: 'https:', hostname: 'heliozeal.com' },
   addEventListener: (evt, fn) => {
     if (!global.window._listeners[evt]) global.window._listeners[evt] = [];
     global.window._listeners[evt].push(fn);

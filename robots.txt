@@ -191,7 +191,7 @@ Allow: /llms.txt
 Allow: /llms-full.txt
 
 # XML Sitemaps
-Sitemap: https://heliozeal.net/sitemap.xml
-Sitemap: https://heliozeal.net/image-sitemap.xml
+Sitemap: https://heliozeal.com/sitemap.xml
+Sitemap: https://heliozeal.com/image-sitemap.xml
 
 

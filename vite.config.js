@@ -2,6 +2,16 @@ import { resolve } from 'path';
 import fs from 'fs';
 import { defineConfig } from 'vite';
 
+const serviceInputs = {};
+if (fs.existsSync(resolve('our-services'))) {
+  fs.readdirSync(resolve('our-services')).forEach(file => {
+    if (file.endsWith('.html')) {
+      const key = 'srv_' + file.replace('.html', '').replace(/[^a-zA-Z0-9]/g, '_');
+      serviceInputs[key] = resolve('our-services', file);
+    }
+  });
+}
+
 export default defineConfig({
   plugins: [
     {
@@ -39,16 +49,8 @@ export default defineConfig({
         knowMore: resolve('know-more.html'),
         collaboratedProducts: resolve('collaborated-products.html'),
         notFound: resolve('404.html'),
-        customSoftware: resolve('our-services/custom-software-development.html'),
-        domainDeployment: resolve('our-services/domain-and-deployment-service.html'),
-        frontendModernization: resolve('our-services/frontend-modernization.html'),
-        fullStackSoftware: resolve('our-services/full-stack-software.html'),
-        legacySoftware: resolve('our-services/legacy-software-modernization.html'),
         microsoft: resolve('microsoft.html'),
         shopify: resolve('shopify.html'),
-        modernAdminDashboards: resolve('our-services/modern-admin-dashboards.html'),
-        mvpDevelopment: resolve('our-services/mvp-development.html'),
-        pwaDevelopment: resolve('our-services/pwa-development.html'),
         salesforce: resolve('salesforce.html'),
         qr: resolve('heliozeal-qr.html'),
         vault: resolve('heliozeal-vault.html'),
@@ -65,7 +67,8 @@ export default defineConfig({
         highlightPartner: resolve('our-highlights/microsoft-salesforce-partner.html'),
         partneredStartups: resolve('partnered-startups.html'),
         becomePartner: resolve('become-a-partner.html'),
-        privacyPolicy: resolve('privacy-policy.html')
+        privacyPolicy: resolve('privacy-policy.html'),
+        ...serviceInputs
       }
     }
   }
