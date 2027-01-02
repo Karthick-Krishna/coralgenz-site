@@ -25,6 +25,7 @@
   <link href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700,900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/main.css">
   <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
   <link rel="stylesheet" href="/assets/css/animations.css">
   <script type="application/ld+json">
   {
@@ -32,12 +33,7 @@
     "@type": "WebPage",
     "name": "Shopify Official Partner | Heliozeal Corporations",
     "url": "https://heliozeal.com/shopify",
-    "description": "Official Shopify Partner building fast online stores, custom themes, Storefront GraphQL headless shops, and reliable app extensions.",
-    "isPartOf": {
-      "@type": "WebSite",
-      "name": "Heliozeal Corporations",
-      "url": "https://heliozeal.com/"
-    }
+    "description": "Official Shopify Partner building fast online stores, custom themes, Storefront GraphQL headless shops, and reliable app extensions."
   }
   </script>
 </head>
@@ -150,7 +146,7 @@
             <a href="/partnered-startups" class="three-dots-item"><span>PARTNERED STARTUPS</span></a>
             <a href="/careers" class="three-dots-item"><span>CAREERS</span></a>
             <a href="/privacy-policy" class="three-dots-item"><span>PRIVACY &amp; POLICIES</span></a>
-            <a href="mailto:contact@heliozeal.net" class="three-dots-item"><span>contact@heliozeal.net</span></a>
+            <a href="mailto:contact@heliozeal.com" class="three-dots-item"><span>contact@heliozeal.com</span></a>
           </div>
         </div>
 
@@ -243,214 +239,63 @@
     <a href="/privacy-policy" class="nav-link">Privacy &amp; Policies</a>
     <a href="/contact" class="btn-primary" style="width: 100%; justify-content: center; margin-top: 8px;">Get Executive Consultation &rarr;</a>
   </div>
-
   <main>
-    <!-- Top Breadcrumb + 1-Tap Partner Switcher -->
     <div class="ap-topbar">
       <div class="ap-wrap ap-topbar-inner">
-        <nav class="ap-crumb" aria-label="Breadcrumb">
-          <a href="/">Home</a>
-          <span class="ap-crumb-sep" aria-hidden="true">&rsaquo;</span>
-          <a href="/#partners">Our Partners</a>
-          <span class="ap-crumb-sep" aria-hidden="true">&rsaquo;</span>
-          <span class="ap-crumb-curr">Shopify</span>
-        </nav>
-        <nav class="ap-switcher" aria-label="Switch partner page">
-          <a href="/salesforce" class="ap-switch-pill">Salesforce</a><a href="/microsoft" class="ap-switch-pill">Microsoft</a><a href="/shopify" class="ap-switch-pill" aria-current="page">Shopify</a><a href="/scavex" class="ap-switch-pill">Scavex Ventures</a>
-        </nav>
+        <div class="ap-nav-row"><a href="/#partners" class="ap-back-btn" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" aria-label="Go back"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg><span>Back</span></a><nav class="ap-crumb" aria-label="Breadcrumb"><a href="/">Home</a> <span class="ap-crumb-sep" aria-hidden="true">&rsaquo;</span> <a href="/#partners">Our Partners</a> <span class="ap-crumb-sep" aria-hidden="true">&rsaquo;</span> <span class="ap-crumb-curr">Shopify</span></nav></div>
+        <nav class="ap-switcher" aria-label="Quick navigation"><a href="/salesforce" class="ap-switch-pill">Salesforce</a><a href="/microsoft" class="ap-switch-pill">Microsoft</a><a href="/shopify" class="ap-switch-pill" aria-current="page">Shopify</a><a href="/scavex" class="ap-switch-pill">Scavex Ventures</a></nav>
       </div>
     </div>
 
-    <!-- 1. Hero Profile Card + 4 Key Highlights -->
     <section class="ap-section" style="padding-top: 4px;">
       <div class="ap-wrap">
         <div class="ap-hero-card">
           <div class="ap-hero-copy">
             <div class="ap-brand-row">
-              <div class="ap-logo-box">
-                <img src="/assets/images/partner-shopify.png" alt="Shopify Official Partner Logo" width="512" height="181" loading="eager" decoding="async">
-              </div>
-              <span class="ap-status-pill">
-                <span class="ap-status-dot" aria-hidden="true"></span>
-                Official Shopify Partner
-              </span>
+              <div class="ap-logo-box"><img src="/assets/images/partner-shopify.png" alt="Shopify logo" width="130" height="44" loading="eager" decoding="async"></div>
+              <span class="ap-status-pill"><span class="ap-status-dot" aria-hidden="true"></span>Official Shopify Partner</span>
             </div>
             <h1 class="ap-hero-title">Fast Online Stores Designed to Convert Buyers.</h1>
-            <p class="ap-hero-desc">As an official Shopify Partner, we craft sleek storefronts, custom Liquid themes, headless GraphQL shops, and checkout extensions that load fast on every phone.</p>
-            <div class="ap-actions">
-              <a href="/contact" class="ap-btn-primary">
-                <span>Start a Shopify Store</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </a>
-              <a href="#capabilities" class="ap-btn-secondary">See What We Build</a>
-            </div>
+            <p class="ap-hero-desc">As an official Shopify Partner, we craft sleek storefronts, custom Liquid themes, headless GraphQL shops, and smooth checkout experiences on every phone.</p>
+            <div class="ap-actions"><a href="/contact" class="ap-btn-primary"><span>Start a Shopify Store</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a><a href="#overview" class="ap-btn-secondary"><span>See Capabilities</span></a></div>
           </div>
           <div class="ap-hero-media">
-            <img src="/assets/images/partners/shopify-hero.jpg" alt="Shopify online storefront, checkout, and growth chart illustration" width="1344" height="756" loading="eager" fetchpriority="high" decoding="async">
+            <img src="/assets/images/partners/shopify-hero.jpg" alt="Shopify online storefront illustration" width="1344" height="756" loading="eager" fetchpriority="high" decoding="async">
           </div>
         </div>
-
-        <div class="ap-stats">
-          <div class="ap-stat"><span class="ap-stat-val">Official</span><span class="ap-stat-lbl">Shopify Partner Program</span></div><div class="ap-stat"><span class="ap-stat-val">GraphQL</span><span class="ap-stat-lbl">Fast Headless Storefronts</span></div><div class="ap-stat"><span class="ap-stat-val">Mobile First</span><span class="ap-stat-lbl">Smooth Phone Checkout</span></div><div class="ap-stat"><span class="ap-stat-val">App Ready</span><span class="ap-stat-lbl">Custom Extensions &amp; Flows</span></div>
-        </div>
+        <div class="ap-stats"><div class="ap-stat"><span class="ap-stat-val">Official</span><span class="ap-stat-lbl">Shopify Partner</span></div><div class="ap-stat"><span class="ap-stat-val">GraphQL</span><span class="ap-stat-lbl">Headless Storefronts</span></div><div class="ap-stat"><span class="ap-stat-val">Mobile First</span><span class="ap-stat-lbl">Fast Phone Checkout</span></div><div class="ap-stat"><span class="ap-stat-val">App Ready</span><span class="ap-stat-lbl">Clean Extensions</span></div></div>
       </div>
     </section>
 
-    <!-- 2. What We Build Together -->
-    <section class="ap-section" id="capabilities">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">What We Build</span>
-            <h2 class="ap-sec-title">Key Capabilities</h2>
-          </div>
-          <p class="ap-sec-sub">Clear, practical work focused on real business results.</p>
-        </div>
-        <div class="ap-caps">
-          <article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><h3 class="ap-cap-title">Online Store Setup</h3><p class="ap-cap-desc">Launch a complete store with products, collections, tax, and shipping.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div><h3 class="ap-cap-title">Custom Theme Design</h3><p class="ap-cap-desc">Clean Liquid themes crafted to match your brand and load fast.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><h3 class="ap-cap-title">Headless Storefronts</h3><p class="ap-cap-desc">Modern custom frontends powered by Shopify Storefront GraphQL.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div><h3 class="ap-cap-title">Payments &amp; Apps</h3><p class="ap-cap-desc">Smooth payment gateways, inventory sync, and custom app extensions.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div><h3 class="ap-cap-title">Speed &amp; Conversion</h3><p class="ap-cap-desc">Trim heavy scripts so product pages open fast on mobile data.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><h3 class="ap-cap-title">Store Migration</h3><p class="ap-cap-desc">Move products, orders, and customers safely from older platforms.</p></article>
-        </div>
-      </div>
-    </section>
+    <section class="ap-section" id="overview"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">What We Build</span><h2 class="ap-sec-title">Key Shopify Capabilities</h2></div><p class="ap-sec-sub">Simple, reliable, and built for real growth.</p></div><div class="ap-caps"><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><h3 class="ap-cap-title">Complete Store Setup</h3><p class="ap-cap-desc">Launch cleanly with products, tax, shipping, and collections.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div><h3 class="ap-cap-title">Custom Liquid Themes</h3><p class="ap-cap-desc">Light, branded storefronts without heavy slow plugins.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><h3 class="ap-cap-title">Headless GraphQL</h3><p class="ap-cap-desc">Custom fast frontends powered by Storefront GraphQL.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div><h3 class="ap-cap-title">Payments &amp; Apps</h3><p class="ap-cap-desc">Connect local gateways, inventory sync, and custom extensions.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div><h3 class="ap-cap-title">Mobile Speed</h3><p class="ap-cap-desc">Trim script bloat so buyers browse smoothly on mobile data.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><h3 class="ap-cap-title">Safe Store Migration</h3><p class="ap-cap-desc">Move catalogs and customer records cleanly from old platforms.</p></article></div></div></section><section class="ap-section"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">Buyer Journey</span><h2 class="ap-sec-title">4-Stage Mobile Conversion Funnel</h2></div><p class="ap-sec-sub">Removing slowdowns at every step from landing page to order.</p></div><div class="ap-diagram-card"><div class="ap-diagram-stage"><svg viewBox="0 0 680 170" role="img" aria-label="Shopify 4-stage buyer conversion funnel">
+  <polygon points="24,18 656,18 606,52 74,52" fill="#0055fe"/>
+  <text x="340" y="40" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff" font-family="Satoshi, Inter, sans-serif">1. Fast Storefront Load — Minimal bloat opens pages quickly on mobile</text>
 
-    <!-- 3. Visual Charts & Graphs -->
-    <section class="ap-section">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">Visual Overview</span>
-            <h2 class="ap-sec-title">Focus Areas &amp; Delivery Flow</h2>
-          </div>
-          <p class="ap-sec-sub">At-a-glance snapshot of how we structure every engagement.</p>
-        </div>
-        <div class="ap-insights">
-          <div class="ap-chart-card">
-            <div class="ap-chart-head">
-              <h3 class="ap-chart-title">Core Shopify Work Breakdown</h3>
-              <span class="ap-chart-tag">Delivery Focus</span>
-            </div>
-            <div class="ap-bars">
-              <div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">Mobile Storefront &amp; Checkout UX</span><span class="ap-bar-val">Primary</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:95%"></div></div></div><div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">Custom Liquid Theme Engineering</span><span class="ap-bar-val">Core</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:90%"></div></div></div><div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">Storefront GraphQL &amp; Headless</span><span class="ap-bar-val">Core</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:84%"></div></div></div><div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">Payment &amp; Inventory Integrations</span><span class="ap-bar-val">Strong</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:88%"></div></div></div><div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">Page Speed Optimization</span><span class="ap-bar-val">Included</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:92%"></div></div></div>
-            </div>
-          </div>
+  <polygon points="78,58 602,58 556,92 124,92" fill="#3b82f6"/>
+  <text x="340" y="80" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff" font-family="Satoshi, Inter, sans-serif">2. Clear Product View — Sharp photos, prices &amp; variants</text>
 
-          <div class="ap-chart-card">
-            <div class="ap-chart-head">
-              <h3 class="ap-chart-title">Typical Store Build Mix</h3>
-              <span class="ap-chart-tag">Blueprint</span>
-            </div>
-            
-      <div class="ap-visual-box">
-        <svg width="104" height="104" viewBox="0 0 104 104" role="img" aria-label="100% Mobile Ready">
-          <circle cx="52" cy="52" r="40" fill="none" stroke="#dbeafe" stroke-width="11"/>
-          <circle cx="52" cy="52" r="40" fill="none" stroke="#0055fe" stroke-width="11" stroke-dasharray="100.53 251.33" stroke-dashoffset="-0.00" transform="rotate(-90 52 52)"/><circle cx="52" cy="52" r="40" fill="none" stroke="#3b82f6" stroke-width="11" stroke-dasharray="62.83 251.33" stroke-dashoffset="-100.53" transform="rotate(-90 52 52)"/><circle cx="52" cy="52" r="40" fill="none" stroke="#60a5fa" stroke-width="11" stroke-dasharray="50.27 251.33" stroke-dashoffset="-163.36" transform="rotate(-90 52 52)"/><circle cx="52" cy="52" r="40" fill="none" stroke="#93c5fd" stroke-width="11" stroke-dasharray="37.70 251.33" stroke-dashoffset="-213.63" transform="rotate(-90 52 52)"/>
-          <text x="52" y="49" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a" font-family="Satoshi, Inter, sans-serif">100%</text>
-          <text x="52" y="63" text-anchor="middle" font-size="8.5" font-weight="700" fill="#64748b" font-family="Inter, sans-serif">Mobile Ready</text>
-        </svg>
-        <ul class="ap-legend"><li><span class="ap-leg-dot" style="background:#0055fe"></span><span>Storefront &amp; UX (40%)</span></li><li><span class="ap-leg-dot" style="background:#3b82f6"></span><span>Theme &amp; Liquid (25%)</span></li><li><span class="ap-leg-dot" style="background:#60a5fa"></span><span>Apps &amp; Payments (20%)</span></li><li><span class="ap-leg-dot" style="background:#93c5fd"></span><span>Speed &amp; QA (15%)</span></li></ul>
-      </div>
-            <div>
-              <div class="ap-bar-meta" style="margin-bottom:4px;">
-                <span class="ap-bar-name">Typical Sprint Rollout</span>
-                <span class="ap-bar-val">Step-by-step</span>
-              </div>
-              
-      <svg viewBox="0 0 280 74" width="100%" style="max-height:78px; display:block;" role="img" aria-label="Project rollout progression chart">
-        <defs>
-          <linearGradient id="apGrad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#0055fe" stop-opacity="0.22"/>
-            <stop offset="100%" stop-color="#0055fe" stop-opacity="0.02"/>
-          </linearGradient>
-        </defs>
-        <line x1="14" y1="56" x2="266" y2="56" stroke="#dbeafe" stroke-width="1"/>
-        <polygon points="14,56 14.0,47.7 77.0,35.8 140.0,24.7 203.0,16.4 266.0,10.0 266.0,56" fill="url(#apGrad)"/>
-        <polyline points="14.0,47.7 77.0,35.8 140.0,24.7 203.0,16.4 266.0,10.0" fill="none" stroke="#0055fe" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="14.0" cy="47.7" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="14.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Setup</text><circle cx="77.0" cy="35.8" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="77.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Design</text><circle cx="140.0" cy="24.7" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="140.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Catalog</text><circle cx="203.0" cy="16.4" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="203.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Test</text><circle cx="266.0" cy="10.0" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="266.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Open</text>
-      </svg>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+  <polygon points="128,98 552,98 506,132 174,132" fill="#dbeafe" stroke="#60a5fa" stroke-width="1"/>
+  <text x="340" y="120" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1e3a8a" font-family="Satoshi, Inter, sans-serif">3. Easy Cart &amp; Payments — Local gateways &amp; clean shipping rules</text>
 
-    <!-- 4. Simple 4-Step Delivery Process -->
-    <section class="ap-section">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">How We Work</span>
-            <h2 class="ap-sec-title">4 Simple Steps to Launch</h2>
-          </div>
-          <p class="ap-sec-sub">No confusing layers — direct weekly progress.</p>
-        </div>
-        <div class="ap-steps">
-          <div class="ap-step"><span class="ap-step-num">STEP 01</span><h3 class="ap-step-title">Plan</h3><p class="ap-step-desc">Organize your product catalog, collections, and store goals.</p></div><div class="ap-step"><span class="ap-step-num">STEP 02</span><h3 class="ap-step-title">Design</h3><p class="ap-step-desc">Craft clean mobile-first pages built for quick browsing.</p></div><div class="ap-step"><span class="ap-step-num">STEP 03</span><h3 class="ap-step-title">Connect</h3><p class="ap-step-desc">Link payments, shipping, discounts, and custom apps.</p></div><div class="ap-step"><span class="ap-step-num">STEP 04</span><h3 class="ap-step-title">Launch</h3><p class="ap-step-desc">Test every cart flow on phones and open for orders.</p></div>
-        </div>
-      </div>
-    </section>
+  <rect x="200" y="138" width="280" height="26" rx="13" fill="#eff6ff" stroke="#0055fe" stroke-width="1.5"/>
+  <text x="340" y="155" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0055fe" font-family="Satoshi, Inter, sans-serif">4. Completed Order &amp; Happy Buyer</text>
+</svg></div></div></div></section><section class="ap-section"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">Simple Process</span><h2 class="ap-sec-title">4 Clear Steps</h2></div><p class="ap-sec-sub">Fast, transparent progress from start to finish.</p></div><div class="ap-steps"><div class="ap-step"><span class="ap-step-num">STEP 01</span><h3 class="ap-step-title">Organize</h3><p class="ap-step-desc">Structure collections and catalog clearly.</p></div><div class="ap-step"><span class="ap-step-num">STEP 02</span><h3 class="ap-step-title">Design</h3><p class="ap-step-desc">Craft clean mobile-first store pages.</p></div><div class="ap-step"><span class="ap-step-num">STEP 03</span><h3 class="ap-step-title">Connect</h3><p class="ap-step-desc">Link payments, shipping &amp; key apps.</p></div><div class="ap-step"><span class="ap-step-num">STEP 04</span><h3 class="ap-step-title">Open</h3><p class="ap-step-desc">Test real checkouts and launch smoothly.</p></div></div></div></section><section class="ap-section"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">Comparison</span><h2 class="ap-sec-title">Why Choose Heliozeal</h2></div><p class="ap-sec-sub">Clear advantages in plain words.</p></div><div class="ap-compare-card"><table class="ap-compare"><thead><tr><th>What Matters</th><th>Heliozeal</th><th>Typical Option</th></tr></thead><tbody><tr><td><strong>Phone Speed</strong></td><td class="ap-col-hz">Lean, quick-loading theme</td><td class="ap-col-dim">Bloated template plugins</td></tr><tr><td><strong>Look &amp; Feel</strong></td><td class="ap-col-hz">Tailored to your brand</td><td class="ap-col-dim">Generic cookie-cutter layout</td></tr><tr><td><strong>Checkout UX</strong></td><td class="ap-col-hz">Tested end-to-end on mobile</td><td class="ap-col-dim">Clunky extra popups</td></tr><tr><td><strong>After Launch</strong></td><td class="ap-col-hz">Clear store training &amp; help</td><td class="ap-col-dim">No clear support</td></tr></tbody></table></div></div></section><section class="ap-section"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">Quick Answers</span><h2 class="ap-sec-title">Common Questions</h2></div><p class="ap-sec-sub">Tap any question to open the short answer.</p></div><div class="ap-faqs"><details class="ap-faq"><summary><span>Can you build a brand-new Shopify store?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. We handle design, product setup, payments, shipping, and testing.</div></details><details class="ap-faq"><summary><span>What does headless Shopify mean?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Using a custom ultra-fast website front end while Shopify manages inventory and checkout.</div></details><details class="ap-faq"><summary><span>Can you speed up an existing slow store?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. We clean heavy scripts, optimize images, and streamline theme code.</div></details><details class="ap-faq"><summary><span>Can my team edit products easily later?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. Everything is organized inside the simple Shopify dashboard.</div></details></div></div></section>
 
-    <!-- 5. Compact Comparison -->
-    <section class="ap-section">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">Side by Side</span>
-            <h2 class="ap-sec-title">Why Teams Work With Heliozeal</h2>
-          </div>
-          <p class="ap-sec-sub">Straightforward engineering built for clarity and speed.</p>
-        </div>
-        <div class="ap-compare-card">
-          <table class="ap-compare">
-            <thead>
-              <tr>
-                <th>What Matters</th>
-                <th>Heliozeal Approach</th>
-                <th>Typical Agency</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>Phone Speed</strong></td><td class="ap-col-hz">Fast, lightweight code</td><td class="ap-col-dim">Bloated slow templates</td></tr><tr><td><strong>Store Style</strong></td><td class="ap-col-hz">Tailored to your brand</td><td class="ap-col-dim">Generic copy-paste layout</td></tr><tr><td><strong>Checkout Flow</strong></td><td class="ap-col-hz">Smooth &amp; tested end-to-end</td><td class="ap-col-dim">Clunky extra plugins</td></tr><tr><td><strong>After Launch</strong></td><td class="ap-col-hz">Clear guides &amp; support</td><td class="ap-col-dim">Left to figure it out</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Quick Answers -->
-    <section class="ap-section">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">Quick Answers</span>
-            <h2 class="ap-sec-title">Common Questions</h2>
-          </div>
-          <p class="ap-sec-sub">Tap any question to read the short answer.</p>
-        </div>
-        <div class="ap-faqs">
-          <details class="ap-faq"><summary><span>Can you build a brand-new Shopify store from scratch?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. We handle design, product setup, payment integration, shipping rules, and launch testing.</div></details><details class="ap-faq"><summary><span>What is a headless Shopify store in simple terms?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">It means using a custom ultra-fast website frontend while Shopify powers your cart, orders, and payments behind the scenes.</div></details><details class="ap-faq"><summary><span>Can you speed up my slow existing Shopify store?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. We audit heavy apps, optimize images, clean up theme code, and improve mobile load times.</div></details><details class="ap-faq"><summary><span>Will I be able to add products myself after launch?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. Everything is organized inside the easy Shopify dashboard so your team can update prices and items anytime.</div></details>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Executive CTA Banner -->
     <section class="ap-section" style="padding-bottom: 12px;">
       <div class="ap-wrap">
         <div class="ap-cta">
           <div>
-            <h2 class="ap-cta-title">Ready to launch or speed up your Shopify store?</h2>
-            <p class="ap-cta-desc">Share your brand and product count. We will reply with a straightforward plan and quote.</p>
+            <h2 class="ap-cta-title">Ready to launch or upgrade your Shopify store?</h2>
+            <p class="ap-cta-desc">Share your product count and goals—we will send a straightforward quote.</p>
           </div>
-          <div class="ap-actions" style="margin-top: 0;">
-            <a href="/contact" class="ap-btn-primary">
-              <span>Start a Shopify Store</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-            <a href="/#partners" class="ap-btn-secondary">All Partners</a>
+          <div class="ap-actions" style="margin-top:0;">
+            <a href="/contact" class="ap-btn-primary"><span>Start a Shopify Store</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a href="/" class="ap-btn-secondary"><span>Back to Home</span></a>
           </div>
         </div>
       </div>
     </section>
   </main>
-
   <footer class="site-footer">
     <div class="container">
       <div class="footer-wrapper">
@@ -492,8 +337,8 @@
           <div>
             <h5 class="footer-col-title">Direct Desk</h5>
             <div class="footer-col-links">
-              <a href="mailto:contact@heliozeal.net">contact@heliozeal.net</a>
-              <a href="mailto:coralgenz@gmail.com">coralgenz@gmail.com</a>
+              <a href="mailto:contact@heliozeal.com">contact@heliozeal.com</a>
+              <a href="mailto:heliozeal.corporations@gmail.com">heliozeal.corporations@gmail.com</a>
               <a href="/privacy-policy">Privacy &amp; Policies</a>
               <a href="#cookie-settings" data-open-cookie-preferences>Cookie Settings</a>
               <a href="/contact">Contact Us</a>

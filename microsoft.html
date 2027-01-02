@@ -25,6 +25,7 @@
   <link href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700,900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/main.css">
   <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
   <link rel="stylesheet" href="/assets/css/animations.css">
   <script type="application/ld+json">
   {
@@ -32,12 +33,7 @@
     "@type": "WebPage",
     "name": "Microsoft Developer Partner | Heliozeal Corporations",
     "url": "https://heliozeal.com/microsoft",
-    "description": "Microsoft Developer Partner and Collaborate/Edge member building reliable cloud apps, modern web software, and secure integrations.",
-    "isPartOf": {
-      "@type": "WebSite",
-      "name": "Heliozeal Corporations",
-      "url": "https://heliozeal.com/"
-    }
+    "description": "Microsoft Developer Partner and Collaborate/Edge member building reliable cloud apps, modern web software, and secure integrations."
   }
   </script>
 </head>
@@ -150,7 +146,7 @@
             <a href="/partnered-startups" class="three-dots-item"><span>PARTNERED STARTUPS</span></a>
             <a href="/careers" class="three-dots-item"><span>CAREERS</span></a>
             <a href="/privacy-policy" class="three-dots-item"><span>PRIVACY &amp; POLICIES</span></a>
-            <a href="mailto:contact@heliozeal.net" class="three-dots-item"><span>contact@heliozeal.net</span></a>
+            <a href="mailto:contact@heliozeal.com" class="three-dots-item"><span>contact@heliozeal.com</span></a>
           </div>
         </div>
 
@@ -243,214 +239,63 @@
     <a href="/privacy-policy" class="nav-link">Privacy &amp; Policies</a>
     <a href="/contact" class="btn-primary" style="width: 100%; justify-content: center; margin-top: 8px;">Get Executive Consultation &rarr;</a>
   </div>
-
   <main>
-    <!-- Top Breadcrumb + 1-Tap Partner Switcher -->
     <div class="ap-topbar">
       <div class="ap-wrap ap-topbar-inner">
-        <nav class="ap-crumb" aria-label="Breadcrumb">
-          <a href="/">Home</a>
-          <span class="ap-crumb-sep" aria-hidden="true">&rsaquo;</span>
-          <a href="/#partners">Our Partners</a>
-          <span class="ap-crumb-sep" aria-hidden="true">&rsaquo;</span>
-          <span class="ap-crumb-curr">Microsoft</span>
-        </nav>
-        <nav class="ap-switcher" aria-label="Switch partner page">
-          <a href="/salesforce" class="ap-switch-pill">Salesforce</a><a href="/microsoft" class="ap-switch-pill" aria-current="page">Microsoft</a><a href="/shopify" class="ap-switch-pill">Shopify</a><a href="/scavex" class="ap-switch-pill">Scavex Ventures</a>
-        </nav>
+        <div class="ap-nav-row"><a href="/#partners" class="ap-back-btn" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" aria-label="Go back"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg><span>Back</span></a><nav class="ap-crumb" aria-label="Breadcrumb"><a href="/">Home</a> <span class="ap-crumb-sep" aria-hidden="true">&rsaquo;</span> <a href="/#partners">Our Partners</a> <span class="ap-crumb-sep" aria-hidden="true">&rsaquo;</span> <span class="ap-crumb-curr">Microsoft</span></nav></div>
+        <nav class="ap-switcher" aria-label="Quick navigation"><a href="/salesforce" class="ap-switch-pill">Salesforce</a><a href="/microsoft" class="ap-switch-pill" aria-current="page">Microsoft</a><a href="/shopify" class="ap-switch-pill">Shopify</a><a href="/scavex" class="ap-switch-pill">Scavex Ventures</a></nav>
       </div>
     </div>
 
-    <!-- 1. Hero Profile Card + 4 Key Highlights -->
     <section class="ap-section" style="padding-top: 4px;">
       <div class="ap-wrap">
         <div class="ap-hero-card">
           <div class="ap-hero-copy">
             <div class="ap-brand-row">
-              <div class="ap-logo-box">
-                <img src="/assets/images/partner-microsoft-light.png" alt="Microsoft Developer Partner Logo" width="456" height="133" loading="eager" decoding="async">
-              </div>
-              <span class="ap-status-pill">
-                <span class="ap-status-dot" aria-hidden="true"></span>
-                Developer Partner &amp; Member
-              </span>
+              <div class="ap-logo-box"><img src="/assets/images/partner-microsoft-light.png" alt="Microsoft logo" width="140" height="40" loading="eager" decoding="async"></div>
+              <span class="ap-status-pill"><span class="ap-status-dot" aria-hidden="true"></span>Developer Partner &amp; Member</span>
             </div>
             <h1 class="ap-hero-title">Modern Cloud Apps Built on Microsoft Standards.</h1>
-            <p class="ap-hero-desc">As a Microsoft Developer Partner and member of Microsoft Collaborate and Edge programs, we build fast, reliable business software, cloud tools, and web apps.</p>
-            <div class="ap-actions">
-              <a href="/contact" class="ap-btn-primary">
-                <span>Start a Microsoft Project</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </a>
-              <a href="#capabilities" class="ap-btn-secondary">See What We Build</a>
-            </div>
+            <p class="ap-hero-desc">As a Microsoft Developer Partner and member of Microsoft Collaborate and Edge programs, we build fast, dependable business software, cloud tools, and web apps.</p>
+            <div class="ap-actions"><a href="/contact" class="ap-btn-primary"><span>Start a Microsoft Project</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a><a href="#overview" class="ap-btn-secondary"><span>See Capabilities</span></a></div>
           </div>
           <div class="ap-hero-media">
-            <img src="/assets/images/partners/microsoft-hero.jpg" alt="Microsoft developer cloud workspace and modular system architecture illustration" width="1344" height="756" loading="eager" fetchpriority="high" decoding="async">
+            <img src="/assets/images/partners/microsoft-hero.jpg" alt="Microsoft developer cloud workspace illustration" width="1344" height="756" loading="eager" fetchpriority="high" decoding="async">
           </div>
         </div>
-
-        <div class="ap-stats">
-          <div class="ap-stat"><span class="ap-stat-val">Dev Partner</span><span class="ap-stat-lbl">Microsoft Partner Network</span></div><div class="ap-stat"><span class="ap-stat-val">Collaborate</span><span class="ap-stat-lbl">Active Program Member</span></div><div class="ap-stat"><span class="ap-stat-val">Edge Member</span><span class="ap-stat-lbl">Modern Browser Standards</span></div><div class="ap-stat"><span class="ap-stat-val">Weekly Demos</span><span class="ap-stat-lbl">Clear Progress Every Sprint</span></div>
-        </div>
+        <div class="ap-stats"><div class="ap-stat"><span class="ap-stat-val">Dev Partner</span><span class="ap-stat-lbl">Microsoft Network</span></div><div class="ap-stat"><span class="ap-stat-val">Collaborate</span><span class="ap-stat-lbl">Program Member</span></div><div class="ap-stat"><span class="ap-stat-val">Edge Member</span><span class="ap-stat-lbl">Browser Standards</span></div><div class="ap-stat"><span class="ap-stat-val">Weekly Demos</span><span class="ap-stat-lbl">Clear Progress</span></div></div>
       </div>
     </section>
 
-    <!-- 2. What We Build Together -->
-    <section class="ap-section" id="capabilities">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">What We Build</span>
-            <h2 class="ap-sec-title">Key Capabilities</h2>
-          </div>
-          <p class="ap-sec-sub">Clear, practical work focused on real business results.</p>
-        </div>
-        <div class="ap-caps">
-          <article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div><h3 class="ap-cap-title">Cloud App Hosting</h3><p class="ap-cap-desc">Set up fast, reliable cloud backends designed to grow with your users.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div><h3 class="ap-cap-title">Web &amp; Desktop Tools</h3><p class="ap-cap-desc">Clean dashboards, portals, and apps tuned for modern browsers.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><h3 class="ap-cap-title">Edge Compatibility</h3><p class="ap-cap-desc">Smooth speed, security, and layout parity across Microsoft Edge.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div><h3 class="ap-cap-title">Identity &amp; API Links</h3><p class="ap-cap-desc">Connect sign-in, email, calendars, and internal tools cleanly.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3 class="ap-cap-title">Security &amp; Access</h3><p class="ap-cap-desc">Role-based logins, encrypted data paths, and regular checks.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div><h3 class="ap-cap-title">Monitoring &amp; Speed</h3><p class="ap-cap-desc">Track uptime, page speed, and real errors before users notice.</p></article>
-        </div>
-      </div>
-    </section>
+    <section class="ap-section" id="overview"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">What We Build</span><h2 class="ap-sec-title">Key Microsoft Capabilities</h2></div><p class="ap-sec-sub">Simple, reliable, and built for real growth.</p></div><div class="ap-caps"><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div><h3 class="ap-cap-title">Cloud Hosting</h3><p class="ap-cap-desc">Fast, dependable cloud backends sized cleanly for growth.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div><h3 class="ap-cap-title">Web &amp; Admin Tools</h3><p class="ap-cap-desc">Clean portals and dashboards tuned for daily business use.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><h3 class="ap-cap-title">Edge Compatibility</h3><p class="ap-cap-desc">Smooth layout and performance across modern browsers.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div><h3 class="ap-cap-title">Sign-In &amp; API Links</h3><p class="ap-cap-desc">Connect Microsoft accounts, calendars, and internal workflows.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3 class="ap-cap-title">Access &amp; Security</h3><p class="ap-cap-desc">Role-based logins, HTTPS encryption, and safe data checks.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div><h3 class="ap-cap-title">Speed &amp; Uptime</h3><p class="ap-cap-desc">Clean monitoring so apps stay responsive under real traffic.</p></article></div></div></section><section class="ap-section"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">Platform Blueprint</span><h2 class="ap-sec-title">3-Tier Microsoft Delivery Stack</h2></div><p class="ap-sec-sub">From browser clarity to reliable cloud hosting underneath.</p></div><div class="ap-diagram-card"><div class="ap-diagram-stage"><svg viewBox="0 0 680 185" role="img" aria-label="Microsoft 3-tier platform stack diagram">
+  <rect x="130" y="14" width="420" height="44" rx="10" fill="#0055fe"/>
+  <text x="340" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff" font-family="Satoshi, Inter, sans-serif">TOP TIER · Edge &amp; Modern Browser Experience</text>
+  <text x="340" y="49" text-anchor="middle" font-size="10.5" fill="#dbeafe" font-family="Inter, sans-serif">Fast, clean pages tuned across desktop &amp; mobile browsers</text>
 
-    <!-- 3. Visual Charts & Graphs -->
-    <section class="ap-section">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">Visual Overview</span>
-            <h2 class="ap-sec-title">Focus Areas &amp; Delivery Flow</h2>
-          </div>
-          <p class="ap-sec-sub">At-a-glance snapshot of how we structure every engagement.</p>
-        </div>
-        <div class="ap-insights">
-          <div class="ap-chart-card">
-            <div class="ap-chart-head">
-              <h3 class="ap-chart-title">Core Microsoft Work Breakdown</h3>
-              <span class="ap-chart-tag">Delivery Focus</span>
-            </div>
-            <div class="ap-bars">
-              <div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">Web Apps &amp; Admin Portals</span><span class="ap-bar-val">Primary</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:93%"></div></div></div><div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">Cloud Deployment &amp; Hosting</span><span class="ap-bar-val">Core</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:89%"></div></div></div><div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">Microsoft Edge Web Quality</span><span class="ap-bar-val">Core</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:86%"></div></div></div><div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">SSO &amp; Business Tool Links</span><span class="ap-bar-val">Strong</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:84%"></div></div></div><div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">Automated Testing &amp; Checks</span><span class="ap-bar-val">Included</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:88%"></div></div></div>
-            </div>
-          </div>
+  <rect x="85" y="70" width="510" height="46" rx="10" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="340" y="90" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f172a" font-family="Satoshi, Inter, sans-serif">MIDDLE TIER · Web Apps, Portals &amp; Single Sign-On</text>
+  <text x="340" y="106" text-anchor="middle" font-size="10.5" fill="#475569" font-family="Inter, sans-serif">Role-based access, dashboards, and Collaborate workflow standards</text>
 
-          <div class="ap-chart-card">
-            <div class="ap-chart-head">
-              <h3 class="ap-chart-title">Typical Engagement Mix</h3>
-              <span class="ap-chart-tag">Blueprint</span>
-            </div>
-            
-      <div class="ap-visual-box">
-        <svg width="104" height="104" viewBox="0 0 104 104" role="img" aria-label="3 Programs">
-          <circle cx="52" cy="52" r="40" fill="none" stroke="#dbeafe" stroke-width="11"/>
-          <circle cx="52" cy="52" r="40" fill="none" stroke="#0055fe" stroke-width="11" stroke-dasharray="95.50 251.33" stroke-dashoffset="-0.00" transform="rotate(-90 52 52)"/><circle cx="52" cy="52" r="40" fill="none" stroke="#3b82f6" stroke-width="11" stroke-dasharray="67.86 251.33" stroke-dashoffset="-95.50" transform="rotate(-90 52 52)"/><circle cx="52" cy="52" r="40" fill="none" stroke="#60a5fa" stroke-width="11" stroke-dasharray="50.27 251.33" stroke-dashoffset="-163.36" transform="rotate(-90 52 52)"/><circle cx="52" cy="52" r="40" fill="none" stroke="#93c5fd" stroke-width="11" stroke-dasharray="37.70 251.33" stroke-dashoffset="-213.63" transform="rotate(-90 52 52)"/>
-          <text x="52" y="49" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a" font-family="Satoshi, Inter, sans-serif">3</text>
-          <text x="52" y="63" text-anchor="middle" font-size="8.5" font-weight="700" fill="#64748b" font-family="Inter, sans-serif">Programs</text>
-        </svg>
-        <ul class="ap-legend"><li><span class="ap-leg-dot" style="background:#0055fe"></span><span>App Engineering (38%)</span></li><li><span class="ap-leg-dot" style="background:#3b82f6"></span><span>Cloud &amp; Hosting (27%)</span></li><li><span class="ap-leg-dot" style="background:#60a5fa"></span><span>Browser &amp; UX (20%)</span></li><li><span class="ap-leg-dot" style="background:#93c5fd"></span><span>QA &amp; Docs (15%)</span></li></ul>
-      </div>
-            <div>
-              <div class="ap-bar-meta" style="margin-bottom:4px;">
-                <span class="ap-bar-name">Typical Sprint Rollout</span>
-                <span class="ap-bar-val">Step-by-step</span>
-              </div>
-              
-      <svg viewBox="0 0 280 74" width="100%" style="max-height:78px; display:block;" role="img" aria-label="Project rollout progression chart">
-        <defs>
-          <linearGradient id="apGrad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#0055fe" stop-opacity="0.22"/>
-            <stop offset="100%" stop-color="#0055fe" stop-opacity="0.02"/>
-          </linearGradient>
-        </defs>
-        <line x1="14" y1="56" x2="266" y2="56" stroke="#dbeafe" stroke-width="1"/>
-        <polygon points="14,56 14.0,46.8 77.0,34.8 140.0,22.9 203.0,14.6 266.0,10.0 266.0,56" fill="url(#apGrad)"/>
-        <polyline points="14.0,46.8 77.0,34.8 140.0,22.9 203.0,14.6 266.0,10.0" fill="none" stroke="#0055fe" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="14.0" cy="46.8" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="14.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Design</text><circle cx="77.0" cy="34.8" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="77.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Build</text><circle cx="140.0" cy="22.9" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="140.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Connect</text><circle cx="203.0" cy="14.6" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="203.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Verify</text><circle cx="266.0" cy="10.0" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="266.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Deploy</text>
-      </svg>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+  <rect x="40" y="128" width="600" height="46" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="340" y="148" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f172a" font-family="Satoshi, Inter, sans-serif">FOUNDATION · Reliable Cloud Hosting, Databases &amp; Monitoring</text>
+  <text x="340" y="164" text-anchor="middle" font-size="10.5" fill="#475569" font-family="Inter, sans-serif">Automated backups, SSL encryption, and smooth scaling for traffic</text>
+</svg></div></div></div></section><section class="ap-section"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">Simple Process</span><h2 class="ap-sec-title">4 Clear Steps</h2></div><p class="ap-sec-sub">Fast, transparent progress from start to finish.</p></div><div class="ap-steps"><div class="ap-step"><span class="ap-step-num">STEP 01</span><h3 class="ap-step-title">Scope</h3><p class="ap-step-desc">Pick the simplest web and cloud setup.</p></div><div class="ap-step"><span class="ap-step-num">STEP 02</span><h3 class="ap-step-title">Build</h3><p class="ap-step-desc">Deliver clean code in weekly sprints.</p></div><div class="ap-step"><span class="ap-step-num">STEP 03</span><h3 class="ap-step-title">Verify</h3><p class="ap-step-desc">Test logins, speed, and mobile screens.</p></div><div class="ap-step"><span class="ap-step-num">STEP 04</span><h3 class="ap-step-title">Deploy</h3><p class="ap-step-desc">Go live with clear support guides.</p></div></div></div></section><section class="ap-section"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">Comparison</span><h2 class="ap-sec-title">Why Choose Heliozeal</h2></div><p class="ap-sec-sub">Clear advantages in plain words.</p></div><div class="ap-compare-card"><table class="ap-compare"><thead><tr><th>What Matters</th><th>Heliozeal</th><th>Typical Option</th></tr></thead><tbody><tr><td><strong>Ecosystem Fit</strong></td><td class="ap-col-hz">Aligned with Microsoft tools</td><td class="ap-col-dim">Rigid generic templates</td></tr><tr><td><strong>Browser Quality</strong></td><td class="ap-col-hz">Tested on Edge &amp; phones</td><td class="ap-col-dim">Desktop-only tests</td></tr><tr><td><strong>Scalability</strong></td><td class="ap-col-hz">Built for growing traffic</td><td class="ap-col-dim">Slow under load</td></tr><tr><td><strong>Updates</strong></td><td class="ap-col-hz">Direct team sync</td><td class="ap-col-dim">Slow ticket chains</td></tr></tbody></table></div></div></section><section class="ap-section"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">Quick Answers</span><h2 class="ap-sec-title">Common Questions</h2></div><p class="ap-sec-sub">Tap any question to open the short answer.</p></div><div class="ap-faqs"><details class="ap-faq"><summary><span>Which Microsoft programs are you part of?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">We are a Microsoft Developer Partner and an active member of Microsoft Collaborate and Microsoft Edge.</div></details><details class="ap-faq"><summary><span>Can you help move our existing site to the cloud?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. We manage clean migrations, domain setup, and ongoing maintenance.</div></details><details class="ap-faq"><summary><span>Do you support Microsoft login for staff?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. We integrate single sign-on and clean role permissions.</div></details><details class="ap-faq"><summary><span>Will the system stay easy to maintain?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. Clean modular structure and clear documentation make updates straightforward.</div></details></div></div></section>
 
-    <!-- 4. Simple 4-Step Delivery Process -->
-    <section class="ap-section">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">How We Work</span>
-            <h2 class="ap-sec-title">4 Simple Steps to Launch</h2>
-          </div>
-          <p class="ap-sec-sub">No confusing layers — direct weekly progress.</p>
-        </div>
-        <div class="ap-steps">
-          <div class="ap-step"><span class="ap-step-num">STEP 01</span><h3 class="ap-step-title">Scope</h3><p class="ap-step-desc">Choose the right Microsoft cloud and web setup for your team.</p></div><div class="ap-step"><span class="ap-step-num">STEP 02</span><h3 class="ap-step-title">Build</h3><p class="ap-step-desc">Write clean, well-structured code with clear weekly demos.</p></div><div class="ap-step"><span class="ap-step-num">STEP 03</span><h3 class="ap-step-title">Check</h3><p class="ap-step-desc">Test speed, sign-in security, and desktop/mobile views.</p></div><div class="ap-step"><span class="ap-step-num">STEP 04</span><h3 class="ap-step-title">Deploy</h3><p class="ap-step-desc">Go live with clean runbooks and simple handover support.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. Compact Comparison -->
-    <section class="ap-section">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">Side by Side</span>
-            <h2 class="ap-sec-title">Why Teams Work With Heliozeal</h2>
-          </div>
-          <p class="ap-sec-sub">Straightforward engineering built for clarity and speed.</p>
-        </div>
-        <div class="ap-compare-card">
-          <table class="ap-compare">
-            <thead>
-              <tr>
-                <th>What Matters</th>
-                <th>Heliozeal Approach</th>
-                <th>Typical Agency</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>Ecosystem Fit</strong></td><td class="ap-col-hz">Aligned with Microsoft tools</td><td class="ap-col-dim">One-size-fits-all templates</td></tr><tr><td><strong>Browser Quality</strong></td><td class="ap-col-hz">Tested on Edge &amp; mobile</td><td class="ap-col-dim">Desktop-only checks</td></tr><tr><td><strong>Speed &amp; Growth</strong></td><td class="ap-col-hz">Built to handle rising traffic</td><td class="ap-col-dim">Slow under load</td></tr><tr><td><strong>Communication</strong></td><td class="ap-col-hz">Direct engineer updates</td><td class="ap-col-dim">Slow ticket chains</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Quick Answers -->
-    <section class="ap-section">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">Quick Answers</span>
-            <h2 class="ap-sec-title">Common Questions</h2>
-          </div>
-          <p class="ap-sec-sub">Tap any question to read the short answer.</p>
-        </div>
-        <div class="ap-faqs">
-          <details class="ap-faq"><summary><span>What Microsoft programs is Heliozeal part of?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">We are a Microsoft Developer Partner and an active member of both Microsoft Collaborate and Microsoft Edge programs.</div></details><details class="ap-faq"><summary><span>Can you help host or move our existing website?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. We handle clean cloud setup, migration, SSL, backups, and ongoing maintenance with minimal downtime.</div></details><details class="ap-faq"><summary><span>Do you support Microsoft sign-in for our staff?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. We can connect single sign-on and role-based access so your team logs in securely with existing accounts.</div></details><details class="ap-faq"><summary><span>Is the software easy for our team to maintain later?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. We keep folder structures clean, document key flows simply, and avoid confusing custom workarounds.</div></details>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Executive CTA Banner -->
     <section class="ap-section" style="padding-bottom: 12px;">
       <div class="ap-wrap">
         <div class="ap-cta">
           <div>
             <h2 class="ap-cta-title">Planning a Microsoft cloud or web build?</h2>
-            <p class="ap-cta-desc">Tell us what you want to launch or improve. We will respond with clear next steps and honest pricing.</p>
+            <p class="ap-cta-desc">Tell us what you need—we reply with simple next steps and clear pricing.</p>
           </div>
-          <div class="ap-actions" style="margin-top: 0;">
-            <a href="/contact" class="ap-btn-primary">
-              <span>Start a Microsoft Project</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-            <a href="/#partners" class="ap-btn-secondary">All Partners</a>
+          <div class="ap-actions" style="margin-top:0;">
+            <a href="/contact" class="ap-btn-primary"><span>Start a Microsoft Project</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a href="/" class="ap-btn-secondary"><span>Back to Home</span></a>
           </div>
         </div>
       </div>
     </section>
   </main>
-
   <footer class="site-footer">
     <div class="container">
       <div class="footer-wrapper">
@@ -492,8 +337,8 @@
           <div>
             <h5 class="footer-col-title">Direct Desk</h5>
             <div class="footer-col-links">
-              <a href="mailto:contact@heliozeal.net">contact@heliozeal.net</a>
-              <a href="mailto:coralgenz@gmail.com">coralgenz@gmail.com</a>
+              <a href="mailto:contact@heliozeal.com">contact@heliozeal.com</a>
+              <a href="mailto:heliozeal.corporations@gmail.com">heliozeal.corporations@gmail.com</a>
               <a href="/privacy-policy">Privacy &amp; Policies</a>
               <a href="#cookie-settings" data-open-cookie-preferences>Cookie Settings</a>
               <a href="/contact">Contact Us</a>

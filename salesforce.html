@@ -25,6 +25,7 @@
   <link href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700,900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/main.css">
   <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
   <link rel="stylesheet" href="/assets/css/animations.css">
   <script type="application/ld+json">
   {
@@ -32,12 +33,7 @@
     "@type": "WebPage",
     "name": "Salesforce ISV Partner | Heliozeal Corporations",
     "url": "https://heliozeal.com/salesforce",
-    "description": "Official Salesforce ISV Partner helping teams build AppExchange apps, Lightning Web Components, Apex workflows, and clean CRM integrations.",
-    "isPartOf": {
-      "@type": "WebSite",
-      "name": "Heliozeal Corporations",
-      "url": "https://heliozeal.com/"
-    }
+    "description": "Official Salesforce ISV Partner helping teams build AppExchange apps, Lightning Web Components, Apex workflows, and clean CRM integrations."
   }
   </script>
 </head>
@@ -150,7 +146,7 @@
             <a href="/partnered-startups" class="three-dots-item"><span>PARTNERED STARTUPS</span></a>
             <a href="/careers" class="three-dots-item"><span>CAREERS</span></a>
             <a href="/privacy-policy" class="three-dots-item"><span>PRIVACY &amp; POLICIES</span></a>
-            <a href="mailto:contact@heliozeal.net" class="three-dots-item"><span>contact@heliozeal.net</span></a>
+            <a href="mailto:contact@heliozeal.com" class="three-dots-item"><span>contact@heliozeal.com</span></a>
           </div>
         </div>
 
@@ -243,214 +239,77 @@
     <a href="/privacy-policy" class="nav-link">Privacy &amp; Policies</a>
     <a href="/contact" class="btn-primary" style="width: 100%; justify-content: center; margin-top: 8px;">Get Executive Consultation &rarr;</a>
   </div>
-
   <main>
-    <!-- Top Breadcrumb + 1-Tap Partner Switcher -->
     <div class="ap-topbar">
       <div class="ap-wrap ap-topbar-inner">
-        <nav class="ap-crumb" aria-label="Breadcrumb">
-          <a href="/">Home</a>
-          <span class="ap-crumb-sep" aria-hidden="true">&rsaquo;</span>
-          <a href="/#partners">Our Partners</a>
-          <span class="ap-crumb-sep" aria-hidden="true">&rsaquo;</span>
-          <span class="ap-crumb-curr">Salesforce</span>
-        </nav>
-        <nav class="ap-switcher" aria-label="Switch partner page">
-          <a href="/salesforce" class="ap-switch-pill" aria-current="page">Salesforce</a><a href="/microsoft" class="ap-switch-pill">Microsoft</a><a href="/shopify" class="ap-switch-pill">Shopify</a><a href="/scavex" class="ap-switch-pill">Scavex Ventures</a>
-        </nav>
+        <div class="ap-nav-row"><a href="/#partners" class="ap-back-btn" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" aria-label="Go back"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg><span>Back</span></a><nav class="ap-crumb" aria-label="Breadcrumb"><a href="/">Home</a> <span class="ap-crumb-sep" aria-hidden="true">&rsaquo;</span> <a href="/#partners">Our Partners</a> <span class="ap-crumb-sep" aria-hidden="true">&rsaquo;</span> <span class="ap-crumb-curr">Salesforce</span></nav></div>
+        <nav class="ap-switcher" aria-label="Quick navigation"><a href="/salesforce" class="ap-switch-pill" aria-current="page">Salesforce</a><a href="/microsoft" class="ap-switch-pill">Microsoft</a><a href="/shopify" class="ap-switch-pill">Shopify</a><a href="/scavex" class="ap-switch-pill">Scavex Ventures</a></nav>
       </div>
     </div>
 
-    <!-- 1. Hero Profile Card + 4 Key Highlights -->
     <section class="ap-section" style="padding-top: 4px;">
       <div class="ap-wrap">
         <div class="ap-hero-card">
           <div class="ap-hero-copy">
             <div class="ap-brand-row">
-              <div class="ap-logo-box">
-                <img src="/assets/images/partner-salesforce.png" alt="Salesforce ISV Partner Logo" width="512" height="358" loading="eager" decoding="async">
-              </div>
-              <span class="ap-status-pill">
-                <span class="ap-status-dot" aria-hidden="true"></span>
-                Official Salesforce ISV Partner
-              </span>
+              <div class="ap-logo-box"><img src="/assets/images/partner-salesforce.png" alt="Salesforce logo" width="120" height="44" loading="eager" decoding="async"></div>
+              <span class="ap-status-pill"><span class="ap-status-dot" aria-hidden="true"></span>Official Salesforce ISV Partner</span>
             </div>
             <h1 class="ap-hero-title">Build Better Salesforce Apps &amp; CRM Workflows.</h1>
             <p class="ap-hero-desc">We help businesses launch AppExchange products, custom Lightning pages, and smooth integrations that connect sales, service, and billing in one place.</p>
-            <div class="ap-actions">
-              <a href="/contact" class="ap-btn-primary">
-                <span>Start a Salesforce Project</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </a>
-              <a href="#capabilities" class="ap-btn-secondary">See What We Build</a>
-            </div>
+            <div class="ap-actions"><a href="/contact" class="ap-btn-primary"><span>Start a Salesforce Project</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a><a href="#overview" class="ap-btn-secondary"><span>See Capabilities</span></a></div>
           </div>
           <div class="ap-hero-media">
-            <img src="/assets/images/partners/salesforce-hero.jpg" alt="Salesforce cloud architecture and CRM data connections illustration" width="1344" height="756" loading="eager" fetchpriority="high" decoding="async">
+            <img src="/assets/images/partners/salesforce-hero.jpg" alt="Salesforce cloud architecture illustration" width="1344" height="756" loading="eager" fetchpriority="high" decoding="async">
           </div>
         </div>
-
-        <div class="ap-stats">
-          <div class="ap-stat"><span class="ap-stat-val">ISV Partner</span><span class="ap-stat-lbl">Verified Salesforce Program</span></div><div class="ap-stat"><span class="ap-stat-val">2GP Ready</span><span class="ap-stat-lbl">Modern Managed Packages</span></div><div class="ap-stat"><span class="ap-stat-val">LWC + Apex</span><span class="ap-stat-lbl">Fast Custom Screens &amp; Logic</span></div><div class="ap-stat"><span class="ap-stat-val">Weekly Demos</span><span class="ap-stat-lbl">Clear Progress Every Sprint</span></div>
-        </div>
+        <div class="ap-stats"><div class="ap-stat"><span class="ap-stat-val">ISV Partner</span><span class="ap-stat-lbl">Verified Program</span></div><div class="ap-stat"><span class="ap-stat-val">2GP Ready</span><span class="ap-stat-lbl">Managed Packages</span></div><div class="ap-stat"><span class="ap-stat-val">LWC + Apex</span><span class="ap-stat-lbl">Custom Screens &amp; Rules</span></div><div class="ap-stat"><span class="ap-stat-val">Weekly Demos</span><span class="ap-stat-lbl">Clear Progress</span></div></div>
       </div>
     </section>
 
-    <!-- 2. What We Build Together -->
-    <section class="ap-section" id="capabilities">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">What We Build</span>
-            <h2 class="ap-sec-title">Key Capabilities</h2>
-          </div>
-          <p class="ap-sec-sub">Clear, practical work focused on real business results.</p>
-        </div>
-        <div class="ap-caps">
-          <article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div><h3 class="ap-cap-title">AppExchange Apps</h3><p class="ap-cap-desc">Plan, build, and package apps ready for the Salesforce marketplace.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><h3 class="ap-cap-title">Custom Apex Backend</h3><p class="ap-cap-desc">Reliable business rules, batch jobs, and automated record updates.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div><h3 class="ap-cap-title">Lightning Web UI</h3><p class="ap-cap-desc">Clean, mobile-friendly screens that feel native inside Salesforce.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div><h3 class="ap-cap-title">API &amp; ERP Sync</h3><p class="ap-cap-desc">Connect Salesforce smoothly with billing, support, and web apps.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3 class="ap-cap-title">Security Review Prep</h3><p class="ap-cap-desc">Safe data access, permission checks, and clean code scans.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div><h3 class="ap-cap-title">Reports &amp; Dashboards</h3><p class="ap-cap-desc">Clear views so managers track leads, sales, and renewals fast.</p></article>
-        </div>
-      </div>
-    </section>
+    <section class="ap-section" id="overview"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">What We Build</span><h2 class="ap-sec-title">Key Salesforce Capabilities</h2></div><p class="ap-sec-sub">Simple, reliable, and built for real growth.</p></div><div class="ap-caps"><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div><h3 class="ap-cap-title">AppExchange Apps</h3><p class="ap-cap-desc">Plan, build, and package apps ready for the Salesforce marketplace.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><h3 class="ap-cap-title">Custom Apex Backend</h3><p class="ap-cap-desc">Reliable business rules, batch jobs, and automated updates.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div><h3 class="ap-cap-title">Lightning Web UI</h3><p class="ap-cap-desc">Clean, mobile-friendly screens built right inside Salesforce.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div><h3 class="ap-cap-title">API &amp; ERP Sync</h3><p class="ap-cap-desc">Connect Salesforce cleanly with billing, support, and web tools.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3 class="ap-cap-title">Security Review Prep</h3><p class="ap-cap-desc">Safe data access, permission checks, and clean code scans.</p></article><article class="ap-cap"><div class="ap-cap-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div><h3 class="ap-cap-title">Reports &amp; Dashboards</h3><p class="ap-cap-desc">Clear views so teams track leads, sales, and renewals easily.</p></article></div></div></section><section class="ap-section"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">How Systems Connect</span><h2 class="ap-sec-title">Salesforce 3-Layer App Flow</h2></div><p class="ap-sec-sub">Clean separation from screens to core business logic and external sync.</p></div><div class="ap-diagram-card"><div class="ap-diagram-stage"><svg viewBox="0 0 680 180" role="img" aria-label="Salesforce 3-layer app architecture diagram">
+  <rect x="14" y="34" width="184" height="112" rx="14" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+  <rect x="14" y="34" width="184" height="28" rx="14" fill="#eff6ff"/>
+  <text x="106" y="53" text-anchor="middle" font-size="11" font-weight="800" fill="#0055fe" font-family="Space Grotesk, monospace">01 · USER INTERFACE</text>
+  <text x="106" y="88" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a" font-family="Satoshi, Inter, sans-serif">Lightning Web UI</text>
+  <text x="106" y="108" text-anchor="middle" font-size="11" fill="#475569" font-family="Inter, sans-serif">Fast mobile &amp; desktop</text>
+  <text x="106" y="124" text-anchor="middle" font-size="11" fill="#475569" font-family="Inter, sans-serif">Salesforce screens</text>
 
-    <!-- 3. Visual Charts & Graphs -->
-    <section class="ap-section">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">Visual Overview</span>
-            <h2 class="ap-sec-title">Focus Areas &amp; Delivery Flow</h2>
-          </div>
-          <p class="ap-sec-sub">At-a-glance snapshot of how we structure every engagement.</p>
-        </div>
-        <div class="ap-insights">
-          <div class="ap-chart-card">
-            <div class="ap-chart-head">
-              <h3 class="ap-chart-title">Core Salesforce Work Breakdown</h3>
-              <span class="ap-chart-tag">Delivery Focus</span>
-            </div>
-            <div class="ap-bars">
-              <div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">Lightning Web Components (LWC)</span><span class="ap-bar-val">Primary</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:94%"></div></div></div><div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">AppExchange &amp; 2GP Packaging</span><span class="ap-bar-val">Core</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:88%"></div></div></div><div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">Apex Automation &amp; Triggers</span><span class="ap-bar-val">Core</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:90%"></div></div></div><div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">External API &amp; ERP Integrations</span><span class="ap-bar-val">Strong</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:82%"></div></div></div><div class="ap-bar-row"><div class="ap-bar-meta"><span class="ap-bar-name">Security &amp; Permission Audits</span><span class="ap-bar-val">Included</span></div><div class="ap-bar-track"><div class="ap-bar-fill" style="width:86%"></div></div></div>
-            </div>
-          </div>
+  <line x1="204" y1="90" x2="242" y2="90" stroke="#0055fe" stroke-width="2.2" stroke-dasharray="4 3"/>
+  <polygon points="242,85 251,90 242,95" fill="#0055fe"/>
 
-          <div class="ap-chart-card">
-            <div class="ap-chart-head">
-              <h3 class="ap-chart-title">Typical Engagement Mix</h3>
-              <span class="ap-chart-tag">Blueprint</span>
-            </div>
-            
-      <div class="ap-visual-box">
-        <svg width="104" height="104" viewBox="0 0 104 104" role="img" aria-label="4 Key Stages">
-          <circle cx="52" cy="52" r="40" fill="none" stroke="#dbeafe" stroke-width="11"/>
-          <circle cx="52" cy="52" r="40" fill="none" stroke="#0055fe" stroke-width="11" stroke-dasharray="100.53 251.33" stroke-dashoffset="-0.00" transform="rotate(-90 52 52)"/><circle cx="52" cy="52" r="40" fill="none" stroke="#3b82f6" stroke-width="11" stroke-dasharray="62.83 251.33" stroke-dashoffset="-100.53" transform="rotate(-90 52 52)"/><circle cx="52" cy="52" r="40" fill="none" stroke="#60a5fa" stroke-width="11" stroke-dasharray="50.27 251.33" stroke-dashoffset="-163.36" transform="rotate(-90 52 52)"/><circle cx="52" cy="52" r="40" fill="none" stroke="#93c5fd" stroke-width="11" stroke-dasharray="37.70 251.33" stroke-dashoffset="-213.63" transform="rotate(-90 52 52)"/>
-          <text x="52" y="49" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a" font-family="Satoshi, Inter, sans-serif">4</text>
-          <text x="52" y="63" text-anchor="middle" font-size="8.5" font-weight="700" fill="#64748b" font-family="Inter, sans-serif">Key Stages</text>
-        </svg>
-        <ul class="ap-legend"><li><span class="ap-leg-dot" style="background:#0055fe"></span><span>Custom App Build (40%)</span></li><li><span class="ap-leg-dot" style="background:#3b82f6"></span><span>UI &amp; LWC Polish (25%)</span></li><li><span class="ap-leg-dot" style="background:#60a5fa"></span><span>API Connections (20%)</span></li><li><span class="ap-leg-dot" style="background:#93c5fd"></span><span>Testing &amp; Launch (15%)</span></li></ul>
-      </div>
-            <div>
-              <div class="ap-bar-meta" style="margin-bottom:4px;">
-                <span class="ap-bar-name">Typical Sprint Rollout</span>
-                <span class="ap-bar-val">Step-by-step</span>
-              </div>
-              
-      <svg viewBox="0 0 280 74" width="100%" style="max-height:78px; display:block;" role="img" aria-label="Project rollout progression chart">
-        <defs>
-          <linearGradient id="apGrad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#0055fe" stop-opacity="0.22"/>
-            <stop offset="100%" stop-color="#0055fe" stop-opacity="0.02"/>
-          </linearGradient>
-        </defs>
-        <line x1="14" y1="56" x2="266" y2="56" stroke="#dbeafe" stroke-width="1"/>
-        <polygon points="14,56 14.0,45.9 77.0,33.9 140.0,23.8 203.0,15.5 266.0,10.0 266.0,56" fill="url(#apGrad)"/>
-        <polyline points="14.0,45.9 77.0,33.9 140.0,23.8 203.0,15.5 266.0,10.0" fill="none" stroke="#0055fe" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="14.0" cy="45.9" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="14.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Plan</text><circle cx="77.0" cy="33.9" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="77.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Build</text><circle cx="140.0" cy="23.8" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="140.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Integrate</text><circle cx="203.0" cy="15.5" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="203.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Test</text><circle cx="266.0" cy="10.0" r="3.5" fill="#ffffff" stroke="#0055fe" stroke-width="2"/><text x="266.0" y="70" text-anchor="middle" font-size="8.5" font-weight="600" fill="#64748b" font-family="Inter, sans-serif">Launch</text>
-      </svg>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+  <rect x="248" y="34" width="184" height="112" rx="14" fill="#0055fe" stroke="#0044cc" stroke-width="1.5"/>
+  <text x="340" y="55" text-anchor="middle" font-size="11" font-weight="800" fill="#dbeafe" font-family="Space Grotesk, monospace">02 · CORE ENGINE</text>
+  <text x="340" y="88" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff" font-family="Satoshi, Inter, sans-serif">Apex &amp; 2GP Package</text>
+  <text x="340" y="108" text-anchor="middle" font-size="11" fill="#eff6ff" font-family="Inter, sans-serif">Safe data rules, triggers,</text>
+  <text x="340" y="124" text-anchor="middle" font-size="11" fill="#eff6ff" font-family="Inter, sans-serif">&amp; permission checks</text>
 
-    <!-- 4. Simple 4-Step Delivery Process -->
-    <section class="ap-section">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">How We Work</span>
-            <h2 class="ap-sec-title">4 Simple Steps to Launch</h2>
-          </div>
-          <p class="ap-sec-sub">No confusing layers — direct weekly progress.</p>
-        </div>
-        <div class="ap-steps">
-          <div class="ap-step"><span class="ap-step-num">STEP 01</span><h3 class="ap-step-title">Plan</h3><p class="ap-step-desc">Map your CRM objects, users, and exact business goals.</p></div><div class="ap-step"><span class="ap-step-num">STEP 02</span><h3 class="ap-step-title">Build</h3><p class="ap-step-desc">Create clean LWC screens, Apex logic, and packages.</p></div><div class="ap-step"><span class="ap-step-num">STEP 03</span><h3 class="ap-step-title">Test</h3><p class="ap-step-desc">Verify permissions, speed, and mobile layouts on real orgs.</p></div><div class="ap-step"><span class="ap-step-num">STEP 04</span><h3 class="ap-step-title">Launch</h3><p class="ap-step-desc">Deploy smoothly with clear guides for your team.</p></div>
-        </div>
-      </div>
-    </section>
+  <line x1="438" y1="90" x2="476" y2="90" stroke="#0055fe" stroke-width="2.2" stroke-dasharray="4 3"/>
+  <polygon points="476,85 485,90 476,95" fill="#0055fe"/>
 
-    <!-- 5. Compact Comparison -->
-    <section class="ap-section">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">Side by Side</span>
-            <h2 class="ap-sec-title">Why Teams Work With Heliozeal</h2>
-          </div>
-          <p class="ap-sec-sub">Straightforward engineering built for clarity and speed.</p>
-        </div>
-        <div class="ap-compare-card">
-          <table class="ap-compare">
-            <thead>
-              <tr>
-                <th>What Matters</th>
-                <th>Heliozeal Approach</th>
-                <th>Typical Agency</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>Team Access</strong></td><td class="ap-col-hz">Talk directly with builders</td><td class="ap-col-dim">Account managers only</td></tr><tr><td><strong>Code Structure</strong></td><td class="ap-col-hz">Clean 2GP &amp; modular LWC</td><td class="ap-col-dim">Hard-to-change scripts</td></tr><tr><td><strong>Updates</strong></td><td class="ap-col-hz">Working demo every week</td><td class="ap-col-dim">Long silence periods</td></tr><tr><td><strong>Handover</strong></td><td class="ap-col-hz">Clear docs &amp; setup guides</td><td class="ap-col-dim">Minimal documentation</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
+  <rect x="482" y="34" width="184" height="112" rx="14" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+  <rect x="482" y="34" width="184" height="28" rx="14" fill="#eff6ff"/>
+  <text x="574" y="53" text-anchor="middle" font-size="11" font-weight="800" fill="#0055fe" font-family="Space Grotesk, monospace">03 · CONNECTIONS</text>
+  <text x="574" y="88" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a" font-family="Satoshi, Inter, sans-serif">ERP &amp; REST Sync</text>
+  <text x="574" y="108" text-anchor="middle" font-size="11" fill="#475569" font-family="Inter, sans-serif">Clean links to billing,</text>
+  <text x="574" y="124" text-anchor="middle" font-size="11" fill="#475569" font-family="Inter, sans-serif">support &amp; web apps</text>
+</svg></div></div></div></section><section class="ap-section"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">Simple Process</span><h2 class="ap-sec-title">4 Clear Steps</h2></div><p class="ap-sec-sub">Fast, transparent progress from start to finish.</p></div><div class="ap-steps"><div class="ap-step"><span class="ap-step-num">STEP 01</span><h3 class="ap-step-title">Plan</h3><p class="ap-step-desc">Map CRM objects and clear goals.</p></div><div class="ap-step"><span class="ap-step-num">STEP 02</span><h3 class="ap-step-title">Build</h3><p class="ap-step-desc">Create LWC screens and Apex rules.</p></div><div class="ap-step"><span class="ap-step-num">STEP 03</span><h3 class="ap-step-title">Test</h3><p class="ap-step-desc">Check mobile views &amp; permissions.</p></div><div class="ap-step"><span class="ap-step-num">STEP 04</span><h3 class="ap-step-title">Launch</h3><p class="ap-step-desc">Deploy smoothly with clear guides.</p></div></div></div></section><section class="ap-section"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">Comparison</span><h2 class="ap-sec-title">Why Choose Heliozeal</h2></div><p class="ap-sec-sub">Clear advantages in plain words.</p></div><div class="ap-compare-card"><table class="ap-compare"><thead><tr><th>What Matters</th><th>Heliozeal</th><th>Typical Option</th></tr></thead><tbody><tr><td><strong>Team Access</strong></td><td class="ap-col-hz">Direct builder communication</td><td class="ap-col-dim">Account managers only</td></tr><tr><td><strong>Code Structure</strong></td><td class="ap-col-hz">Modular 2GP &amp; clean LWC</td><td class="ap-col-dim">Hard-to-change scripts</td></tr><tr><td><strong>Updates</strong></td><td class="ap-col-hz">Working demo every week</td><td class="ap-col-dim">Long gaps</td></tr><tr><td><strong>Handover</strong></td><td class="ap-col-hz">Clear setup guides</td><td class="ap-col-dim">Minimal notes</td></tr></tbody></table></div></div></section><section class="ap-section"><div class="ap-wrap"><div class="ap-sec-head"><div><span class="ap-eyebrow">Quick Answers</span><h2 class="ap-sec-title">Common Questions</h2></div><p class="ap-sec-sub">Tap any question to open the short answer.</p></div><div class="ap-faqs"><details class="ap-faq"><summary><span>Do you build apps for the Salesforce AppExchange?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. We design, build, test, and package Salesforce apps ready for customer orgs.</div></details><details class="ap-faq"><summary><span>Can you improve an existing Salesforce setup?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. We replace slow pages with clean Lightning Web Components and tidy workflows.</div></details><details class="ap-faq"><summary><span>How do we track progress?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">You receive working demos every week and direct chat with your engineers.</div></details><details class="ap-faq"><summary><span>Do custom screens work on mobile?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. Every screen is checked across both desktop and phone views.</div></details></div></div></section>
 
-    <!-- 6. Quick Answers -->
-    <section class="ap-section">
-      <div class="ap-wrap">
-        <div class="ap-sec-head">
-          <div>
-            <span class="ap-eyebrow">Quick Answers</span>
-            <h2 class="ap-sec-title">Common Questions</h2>
-          </div>
-          <p class="ap-sec-sub">Tap any question to read the short answer.</p>
-        </div>
-        <div class="ap-faqs">
-          <details class="ap-faq"><summary><span>Do you build apps for the Salesforce AppExchange?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. We help design, build, test, and package Salesforce apps so they are ready for customer orgs and review.</div></details><details class="ap-faq"><summary><span>Can you improve an existing Salesforce setup?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. We clean up slow screens, replace outdated code with Lightning Web Components, and fix messy workflows.</div></details><details class="ap-faq"><summary><span>How do we track progress during the project?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">You receive a working demo every week and direct chat access to the engineers working on your org.</div></details><details class="ap-faq"><summary><span>Will the screens work nicely on phones too?</span><span class="ap-faq-chev" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></summary><div class="ap-faq-body">Yes. Every custom Lightning screen is tested on desktop and mobile layouts so field teams can use it easily.</div></details>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Executive CTA Banner -->
     <section class="ap-section" style="padding-bottom: 12px;">
       <div class="ap-wrap">
         <div class="ap-cta">
           <div>
-            <h2 class="ap-cta-title">Ready to upgrade or launch on Salesforce?</h2>
-            <p class="ap-cta-desc">Share your goals in a quick call. We will suggest a clear, simple plan with weekly milestones.</p>
+            <h2 class="ap-cta-title">Ready to launch or improve on Salesforce?</h2>
+            <p class="ap-cta-desc">Share your goals via /contact and get a clear step-by-step plan.</p>
           </div>
-          <div class="ap-actions" style="margin-top: 0;">
-            <a href="/contact" class="ap-btn-primary">
-              <span>Start a Salesforce Project</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-            <a href="/#partners" class="ap-btn-secondary">All Partners</a>
+          <div class="ap-actions" style="margin-top:0;">
+            <a href="/contact" class="ap-btn-primary"><span>Start a Salesforce Project</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a href="/" class="ap-btn-secondary"><span>Back to Home</span></a>
           </div>
         </div>
       </div>
     </section>
   </main>
-
   <footer class="site-footer">
     <div class="container">
       <div class="footer-wrapper">
@@ -492,8 +351,8 @@
           <div>
             <h5 class="footer-col-title">Direct Desk</h5>
             <div class="footer-col-links">
-              <a href="mailto:contact@heliozeal.net">contact@heliozeal.net</a>
-              <a href="mailto:coralgenz@gmail.com">coralgenz@gmail.com</a>
+              <a href="mailto:contact@heliozeal.com">contact@heliozeal.com</a>
+              <a href="mailto:heliozeal.corporations@gmail.com">heliozeal.corporations@gmail.com</a>
               <a href="/privacy-policy">Privacy &amp; Policies</a>
               <a href="#cookie-settings" data-open-cookie-preferences>Cookie Settings</a>
               <a href="/contact">Contact Us</a>

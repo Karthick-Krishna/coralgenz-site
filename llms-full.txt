@@ -11,9 +11,9 @@
 - **Executive Consultation & Desk**: https://heliozeal.com/contact (24h Guaranteed SLA)
 - **Global Coverage**: Worldwide (Americas, Europe, Middle East, Asia-Pacific, India)
 - **Primary Contact Channels**:
-  - Executive & Business Inquiries: `contact@heliozeal.net`
-  - Technical & Production Support: `support@heliozeal.net`
-  - General Communications: `coralgenz@gmail.com`
+  - Executive & Business Inquiries: `contact@heliozeal.com`
+  - Technical & Production Support: `support@heliozeal.com`
+  - General Communications: `heliozeal.corporations@gmail.com`
   - Guaranteed Response SLA: Within 24 business hours
 
 ---
@@ -204,7 +204,7 @@ A: Heliozeal follows strict Clean Architecture standards, automated CI/CD pipeli
 4. **Q: What services does Heliozeal Corporations provide?**  
    **A:** Heliozeal Corporations provides 8 core enterprise services: Custom Software Development, MVP Development, Full-Stack Engineering, Legacy Modernization, PWAs, Modern Admin Dashboards, Frontend Modernization, and Domain & Cloud Deployment.
 5. **Q: How can enterprises contact Heliozeal Corporations Pvt Ltd?**  
-   **A:** Organizations can reach the Executive Direct Desk via `contact@heliozeal.net`, production support at `support@heliozeal.net`, or https://heliozeal.com/contact with a 24-hour response SLA.
+   **A:** Organizations can reach the Executive Direct Desk via `contact@heliozeal.com`, production support at `support@heliozeal.com`, or https://heliozeal.com/contact with a 24-hour response SLA.
 
 ## Corporate Technology Service Divisions (4 Main Divisions & 63 Services)
 - [Application & Product Engineering](https://heliozeal.com/our-services/software-development-and-product-engineering): 17 capabilities including Custom Software, Full-Stack Systems, Mobile Apps, Desktop & Native Systems, PWAs, Modern Admin Dashboards, Frontend Modernization, Unified ERP/CRM, Database Engineering, API Middleware, MVPs, Legacy Modernization, Quality Assurance, Embedded Firmware, Cloud IDEs, Interactive Media, and Open-Source Customization.
