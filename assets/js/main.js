@@ -45,6 +45,8 @@ function initCore() {
   init3DHeroTilt();
   initSliderTracks();
   initCookieConsent();
+  initWhyPeekDeck();
+  initPrinciplesMatrix();
 }
 
 if (document.readyState === 'loading') {
@@ -751,6 +753,188 @@ function initSliderTracks() {
       isProgrammaticVal = false;
     });
   }
+}
+
+function initWhyPeekDeck() {
+  const track = document.getElementById('wpTrack');
+  const prevBtn = document.getElementById('wpPrev');
+  const nextBtn = document.getElementById('wpNext');
+  const counterEl = document.getElementById('wpCounter');
+  const dotsWrap = document.getElementById('wpDots');
+  if (!track) return;
+
+  const cards = Array.from(track.querySelectorAll('.wp-card'));
+  const dots = dotsWrap ? Array.from(dotsWrap.querySelectorAll('.wp-dot')) : [];
+  let activeIdx = 0;
+  let scrollRaf = null;
+
+  function setActive(idx) {
+    activeIdx = Math.max(0, Math.min(cards.length - 1, idx));
+    if (counterEl) {
+      counterEl.textContent = `${String(activeIdx + 1).padStart(2, '0')} / ${cards.length}`;
+    }
+    dots.forEach((dot, i) => dot.classList.toggle('active', i === activeIdx));
+  }
+
+  function getCardStep() {
+    if (cards.length < 2) return 300;
+    const diff = cards[1].offsetLeft - cards[0].offsetLeft;
+    return diff > 0 ? diff : cards[0].offsetWidth + 12;
+  }
+
+  function goTo(idx) {
+    const targetIdx = (idx + cards.length) % cards.length;
+    const card = cards[targetIdx];
+    if (!card) return;
+    setActive(targetIdx);
+    track.scrollTo({ left: card.offsetLeft, behavior: 'smooth' });
+  }
+
+  if (prevBtn) prevBtn.addEventListener('click', () => goTo(activeIdx - 1));
+  if (nextBtn) nextBtn.addEventListener('click', () => goTo(activeIdx + 1));
+  dots.forEach((dot, i) => dot.addEventListener('click', () => goTo(i)));
+
+  track.addEventListener(
+    'scroll',
+    () => {
+      if (scrollRaf) return;
+      scrollRaf = requestAnimationFrame(() => {
+        scrollRaf = null;
+        const maxScroll = Math.max(1, track.scrollWidth - track.clientWidth);
+        if (track.scrollLeft >= maxScroll - 4) {
+          setActive(cards.length - 1);
+          return;
+        }
+        const idx = Math.round(track.scrollLeft / getCardStep());
+        if (idx !== activeIdx) setActive(idx);
+      });
+    },
+    { passive: true }
+  );
+}
+
+function initPrinciplesMatrix() {
+  const grid = document.getElementById('pmGrid');
+  const dialog = document.getElementById('pmDialog');
+  const dataEl = document.getElementById('pmData');
+  if (!grid || !dialog || !dataEl) return;
+
+  let principles = [];
+  try {
+    principles = JSON.parse(dataEl.textContent || '[]');
+  } catch {
+    return;
+  }
+  if (!principles.length) return;
+
+  const tabs = Array.from(document.querySelectorAll('#values .pm-tab'));
+  const cards = Array.from(grid.querySelectorAll('.pm-card'));
+  const closeBtn = document.getElementById('pmDialogClose');
+  const prevBtn = document.getElementById('pmDialogPrev');
+  const nextBtn = document.getElementById('pmDialogNext');
+  const codeEl = document.getElementById('pmDialogCode');
+  const statusEl = document.getElementById('pmDialogStatus');
+  const titleEl = document.getElementById('pmDialogTitle');
+  const descEl = document.getElementById('pmDialogDesc');
+  const pillarsEl = document.getElementById('pmDialogPillars');
+  const pledgeEl = document.getElementById('pmDialogPledge');
+  const guarantorEl = document.getElementById('pmDialogGuarantor');
+  const delivEl = document.getElementById('pmDialogDeliv');
+  const countEl = document.getElementById('pmDialogCount');
+  const chartLabelEl = document.getElementById('pmDialogChartLabel');
+  const chartValEl = document.getElementById('pmDialogChartVal');
+  const barsEl = document.getElementById('pmDialogBars');
+  const imgEl = document.getElementById('pmDialogImg');
+
+  let activeIdx = 0;
+
+  function renderDialog(idx) {
+    activeIdx = (idx + principles.length) % principles.length;
+    const p = principles[activeIdx];
+    if (codeEl) codeEl.textContent = p.code;
+    if (statusEl) statusEl.textContent = p.status;
+    if (titleEl) titleEl.textContent = p.title;
+    if (descEl) descEl.textContent = p.desc;
+    if (imgEl && p.img) {
+      imgEl.src = p.img;
+      imgEl.alt = p.title;
+    }
+    if (pledgeEl) pledgeEl.textContent = `\u201C${p.pledge}\u201D`;
+    if (guarantorEl) guarantorEl.textContent = p.guarantor;
+    if (delivEl) delivEl.textContent = p.deliverable;
+    if (countEl) countEl.textContent = `${p.num} / ${String(principles.length).padStart(2, '0')}`;
+    if (chartLabelEl) chartLabelEl.textContent = p.chart_label || 'Benchmark';
+    if (chartValEl) chartValEl.textContent = p.chart_val || '';
+    if (barsEl && Array.isArray(p.chart_bars)) {
+      barsEl.innerHTML = '';
+      p.chart_bars.forEach((v, i) => {
+        const bar = document.createElement('i');
+        bar.style.height = `${Math.max(18, Math.min(100, v))}%`;
+        if (i === p.chart_bars.length - 1) bar.className = 'peak';
+        barsEl.appendChild(bar);
+      });
+    }
+
+    if (pillarsEl) {
+      pillarsEl.innerHTML = '';
+      p.pillars.forEach(([pt, pd], i) => {
+        const row = document.createElement('div');
+        row.className = 'pm-d-pillar';
+        const num = document.createElement('span');
+        num.className = 'pm-d-pnum';
+        num.textContent = String(i + 1);
+        const wrap = document.createElement('div');
+        const h = document.createElement('strong');
+        h.textContent = pt;
+        const d = document.createElement('p');
+        d.textContent = pd;
+        wrap.append(h, d);
+        row.append(num, wrap);
+        pillarsEl.appendChild(row);
+      });
+    }
+  }
+
+  cards.forEach((card) => {
+    card.addEventListener('click', () => {
+      const idx = parseInt(card.getAttribute('data-pm-idx') || '0', 10);
+      renderDialog(idx);
+      dialog.showModal();
+    });
+  });
+
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  if (prevBtn) prevBtn.addEventListener('click', () => renderDialog(activeIdx - 1));
+  if (nextBtn) nextBtn.addEventListener('click', () => renderDialog(activeIdx + 1));
+
+  if (!('closedBy' in HTMLDialogElement.prototype)) {
+    const outside = (e) => {
+      const r = dialog.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    let pressedOutside = false;
+    dialog.addEventListener('pointerdown', (e) => {
+      pressedOutside = outside(e);
+    });
+    dialog.addEventListener('pointerup', (e) => {
+      if (pressedOutside && outside(e)) dialog.close();
+    });
+  }
+
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const cat = tab.getAttribute('data-category') || 'trust';
+      tabs.forEach((t) => {
+        const active = t === tab;
+        t.classList.toggle('active', active);
+        t.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      cards.forEach((card) => {
+        const match = cat === 'all' || card.getAttribute('data-category') === cat;
+        card.hidden = !match;
+      });
+    });
+  });
 }
 
 /* FAQ Section Toggle (See More / Show Less) */

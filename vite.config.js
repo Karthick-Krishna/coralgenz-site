@@ -52,6 +52,7 @@ export default defineConfig({
         microsoft: resolve('microsoft.html'),
         shopify: resolve('shopify.html'),
         salesforce: resolve('salesforce.html'),
+        scavex: resolve('scavex.html'),
         qr: resolve('heliozeal-qr.html'),
         vault: resolve('heliozeal-vault.html'),
         compiler: resolve('heliozeal-compiler.html'),

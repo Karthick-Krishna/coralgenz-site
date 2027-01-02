@@ -8,7 +8,7 @@ For the exhaustive technical specification, cryptographic proofs, leadership dos
 - [Homepage](https://heliozeal.com/): Enterprise IT solutions, custom software engineering, and corporate overview.
 - [About Heliozeal Corporations](https://heliozeal.com/about-us): Corporate profile, history, mission, technology certifications, and engineering values.
 - [Enterprise Solutions](https://heliozeal.com/enterprise-solutions): Industry software solutions for finance, healthcare, retail, legal, SaaS, and education.
-- [Security & Trust Center](https://heliozeal.com/security-and-trust): Zero-knowledge security, 100% client IP ownership, and global compliance standards.
+- [Security & Trust Center](https://heliozeal.com/security-and-trust): Zero-knowledge security, and global compliance standards.
 - [Client Impact & Case Studies](https://heliozeal.com/case-studies): Real-world results across rapid product launches, cloud migrations, and e-commerce growth.
 - [Careers & Culture](https://heliozeal.com/careers): Global engineering roles, technical standards, and certification tracks.
 - [Executive Team](https://heliozeal.com/team): Executive directory and software architects behind Heliozeal Corporations.
@@ -59,7 +59,7 @@ For the exhaustive technical specification, cryptographic proofs, leadership dos
 - [Executive Team & Engineering](https://heliozeal.com/team): Founder-led corporate governance and software engineering directory.
 - [Privacy Policy](https://heliozeal.com/privacy-policy): Zero-knowledge privacy standards, DPDP Act 2023, and GDPR compliance statements.
 
-## Corporate Technology Service Divisions (4 Main Divisions & 40 Services)
+## Corporate Technology Service Divisions (4 Main Divisions & 63 Services)
 - [Application & Product Engineering](https://heliozeal.com/our-services/software-development-and-product-engineering): 17 capabilities including Custom Software, Full-Stack Systems, Mobile Apps, Desktop & Native Systems, PWAs, Modern Admin Dashboards, Frontend Modernization, Unified ERP/CRM, Database Engineering, API Middleware, MVPs, Legacy Modernization, Quality Assurance, Embedded Firmware, Cloud IDEs, Interactive Media, and Open-Source Customization.
 - [SaaS Products & Digital Platforms](https://heliozeal.com/our-services/software-products-saas-and-digital-platforms): 7 platform capabilities including Multi-Tenant SaaS, Developer PaaS Tooling, B2B Portals & Marketplaces, Document Utilities, Zero-Knowledge Encryption Vaults, Smart QR Telemetry, and Headless Commerce Storefronts.
 - [Cloud Architecture & Consulting](https://heliozeal.com/our-services/it-services-consulting-cloud-and-infrastructure): 10 cloud & advisory capabilities including Technology Transformation Strategy, Architecture Blueprints, Cloud Migration & Serverless, Domain & Deployment, High-Volume Storage Pipelines, Reliability Engineering & CI/CD, Production SLA Support, End-to-End Platform Rollouts, Dedicated Engineering Pods, and Fractional CTO Advisory.
